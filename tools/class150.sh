@@ -24,7 +24,7 @@ helper_()  # folder
 {
     local m="$GAME/DerailValley_Data/Managed" refs=() r; mkdir -p "$1"
     for r in Assembly-CSharp UnityEngine UnityEngine.CoreModule DV.ThingTypes DV.Utils DV.UI DV.RailTrack DV.PointSet net.smkd.vector3d DV.Telemetry DV.Common UnityModManager/UnityModManager UnityModManager/0Harmony; do refs+=("-reference:$(win "$m/$r.dll")"); done
-    "$CSC" -nologo -target:library -optimize+ "-out:$(win "$1/DVRTClass150.dll")" "${refs[@]}" "$(win "$HERE/runtime/Main.cs")" "$(win "$HERE/runtime/CabRuntimeFixes.cs")"
+    "$CSC" -nologo -target:library -optimize+ "-out:$(win "$1/DVRTClass150.dll")" "${refs[@]}" "$(win "$HERE/runtime/Main.cs")" "$(win "$HERE/runtime/CabRuntimeFixes.cs")" "$(win "$HERE/runtime/PassengerJobLengths.cs")"
 }
 
 case "$step" in
@@ -37,7 +37,8 @@ check)   out="$(cygpath -m "$(realpath "$1")")"; b="$out/dvrt_class150/ccl_bundl
          for i in 0 1 2 3 4 5; do if wait "${pids[$i]}"; then echo "PASS ${names[$i]}"; else echo "FAIL ${names[$i]}, see $out/checks/${names[$i]}.log"; bad=1; fi; done; exit $bad ;;
 drive)   out="$(realpath "$1")"; mkdir -p "$out/drive"; CLASS150_DRIVE_OUT="$(cygpath -m "$out/drive")" unity_ Class150DriveProbe.RunFromCommandLine "$out/drive/unity.log"; code=$?; [ $code = 0 ] && echo "PASS drive" || echo "FAIL drive"; exit $code ;;
 helper)  helper_ "$1" ;;
-test)    t="$HERE/build/test"; mkdir -p "$t"; "$CSC" -nologo -target:exe "-out:$(win "$t/RadioSpawnTests.exe")" "$(win "$HERE/runtime/Main.cs")" "$(win "$HERE/runtime/tests/GameApiStubs.cs")" "$(win "$HERE/runtime/tests/RadioSpawnTests.cs")" && "$t/RadioSpawnTests.exe" ;;
+test)    t="$HERE/build/test"; mkdir -p "$t"; "$CSC" -nologo -target:exe "-out:$(win "$t/RadioSpawnTests.exe")" "$(win "$HERE/runtime/Main.cs")" "$(win "$HERE/runtime/tests/GameApiStubs.cs")" "$(win "$HERE/runtime/tests/RadioSpawnTests.cs")" && "$t/RadioSpawnTests.exe" || exit 1
+         h="$GAME/DerailValley_Data/Managed/UnityModManager/0Harmony.dll"; cp "$h" "$t/" && "$CSC" -nologo -target:exe "-out:$(win "$t/PassengerJobLengthsTests.exe")" "-reference:$(win "$h")" "$(win "$HERE/runtime/PassengerJobLengths.cs")" "$(win "$HERE/runtime/tests/PassengerJobLengthsTests.cs")" && "$t/PassengerJobLengthsTests.exe" ;;
 package) out="$(realpath "$1")"; grep -q '"exported":true' "$out/result.json" || { echo "that build did not finish"; exit 1; }
          helper_ "$HERE/build/helper" && python "$(win "$HERE/tools/package.py")" "$(win "$out")" ;;
 *)       sed -n '2,14p' "${BASH_SOURCE[0]}"; exit 1 ;;

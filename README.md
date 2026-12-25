@@ -24,7 +24,7 @@ A two-car British Rail Class 150 diesel multiple unit, as a drivable passenger t
 
 By hand: copy the `dvrt_class150` folder from the ZIP into `Derail Valley\Mods`. When updating, delete the old folder first.
 
-**Getting one:** spawn it with the comms radio, which always places the complete pair, or take a regional job from Passenger Jobs. It does not appear at stations by itself. In career you need the DH4 licence, and Multiple Unit to drive both engines from one cab.
+**Getting one:** spawn it with the comms radio, which always places the complete pair, or take a job from Passenger Jobs: regional jobs use 2 or 4 cars, intercity jobs 6 or 8, where the platforms are long enough. It does not appear at stations by itself. In career you need the DH4 licence, and Multiple Unit to drive both engines from one cab.
 
 **Seated passengers:** install [DV People](https://www.nexusmods.com/derailvalley/mods/1601), then copy the 16 files from the mod's `passengers` folder into `Derail Valley\Mods\DV_People\PassengerCars`. Copy them again when you update the mod.
 

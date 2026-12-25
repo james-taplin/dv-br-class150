@@ -20,7 +20,8 @@ namespace DVRTClass150
             Logger = entry.Logger;
             harmony = new Harmony(entry.Info.Id + ".complete-unit-radio");
             harmony.PatchAll(typeof(Main).Assembly);
-            Logger.Log("Class 150 radio spawning uses the game's complete-consist placement. Passenger Jobs uses native CCL trainsets.");
+            Logger.Log("Class 150 radio spawning uses the game's complete-consist placement.");
+            PassengerJobLengths.Install(harmony);
             return true;
         }
     }
