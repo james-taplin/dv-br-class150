@@ -309,10 +309,12 @@ public static class Class150Build
         PlaceInfoBoards(root.transform,backwards);
         // CCL processes fuel sockets from the main car prefab. The separate
         // external-interactables prefab is used for brake-release controls.
-        foreach(float side in new[]{-1.42f,1.42f})
+        foreach(float side in new[]{-1.18f,1.18f})
         {
-            var cap=Child(root.transform,"[fuel de2]",CabPoint(backwards,new Vector3(side,.98f,1.2f)));
-            cap.localRotation=Quaternion.Euler(0,backwards?180:0,0)*Quaternion.Euler(0,side<0?-90:90,0);
+            // The game's fuel point opens along its own up axis and is 58 mm deep about
+            // its centre. Its foot sits 3 mm into the flat outer face of the fuel tank.
+            var cap=Child(root.transform,"[fuel de2]",CabPoint(backwards,new Vector3(side,.85f,4.05f)));
+            cap.localRotation=Quaternion.Euler(0,backwards?180:0,0)*Quaternion.Euler(270,side<0?90:270,0);
         }
         Class150NativeRepair.ConfigureExterior(root,backwards,Placeholder);
         ValidateNativeComponents(root); PrefabUtility.SaveAsPrefabAsset(root,path); PrefabUtility.UnloadPrefabContents(root);

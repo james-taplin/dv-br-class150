@@ -27,7 +27,7 @@ for c in cars:
     box=[d for i,d in D.items() if K[i]=='BoxCollider' and d['m_GameObject']['m_PathID']==go]
     check(c+' solid body box',len(box)==1 and not box[0]['m_IsTrigger'] and box[0]['m_Size']['z']>20,box and box[0]['m_Size'])
     caps=sorted(round(D[T[i]]['m_LocalPosition']['x'],2) for i,d in D.items() if K[i]=='GameObject' and d['m_Name']=='[fuel de2]' and path(i).startswith(c+'_template/'))
-    check(c+' native fuel point each side',caps==[-1.42,1.42],caps)
+    check(c+' native fuel point each side',caps==[-1.18,1.18],caps)
     tanks={d['ID']:d['capacity'] for d in C['ResourceContainerProxy'] if path(d['m_GameObject']['m_PathID']).startswith(c+'_template/')}
     check(c+' own fuel, oil and sand',set(tanks)=={'fuel','oil','sand'} and all(v>0 for v in tanks.values()),tanks)
     ends=[n for n in('[coupler_rig_front]','[coupler_rig_rear]') if any(K[i]=='GameObject' and d['m_Name']==n and path(i).startswith(c+'_template/') for i,d in D.items())]

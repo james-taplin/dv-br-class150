@@ -55,28 +55,31 @@ public static class Class150Cab
         var group=frame.gameObject.AddComponent<LODGroup>();group.SetLODs(new[]{new LOD(.0052f,parts)});group.RecalculateBounds();
     }
 
-    // Work in the completed cab's own RHD frame. Native donor pivots are not
-    // mesh centres: measured full-travel envelopes establish each mounting
-    // height, while Move carries its non-VR interaction area rigidly with it.
+    // Work in the completed cab's own RHD frame. Move carries the non-VR
+    // interaction area rigidly with each control. Measured on the game's meshes:
+    // round pivots sit half in the panel; the reverser's dome too. The handles of
+    // the two brakes lie almost flat, so those go down until the base meets the
+    // desk and the grip just clears its scale. Knobs are sunk to their skirt.
     static void ArrangeFinishedCab(Transform fit)
     {
-        Move(fit,"C_Train brake",new Vector3(.670f,2.048282f,9.700f));
-        Move(fit,"C_Aux independent brake",new Vector3(.940f,2.049826f,9.665f));
-        Move(fit,"C_Reverser",new Vector3(1.070f,2.030974f,9.645f));
-        Move(fit,"C_Throttle",new Vector3(1.100f,2.070434f,9.820f));
-        Move(fit,"C_Dynamic brake",new Vector3(1.015f,2.06652f,9.785f));
+        Move(fit,"C_Train brake",new Vector3(.670f,2.040282f,9.700f));
+        Move(fit,"C_Aux independent brake",new Vector3(.940f,2.042826f,9.665f));
+        Move(fit,"C_Reverser",new Vector3(1.070f,2.011174f,9.645f));
+        Move(fit,"C_Throttle",new Vector3(1.100f,Class150CabShapes.DeskTop,9.820f));
+        Move(fit,"C_Dynamic brake",new Vector3(1.015f,Class150CabShapes.DeskTop,9.785f));
         var deck=Quaternion.Euler(90,0,0);
-        Move(fit,"C_Horn",new Vector3(.820f,2.044500f,9.560f),deck);
-        Move(fit,"C_Wipers",new Vector3(.530f,2.045802f,9.850f),deck);
-        Move(fit,"C_Bell",new Vector3(.700f,2.058798f,9.850f),deck);
-        Move(fit,"C_Sander",new Vector3(.870f,2.045802f,9.850f),deck);
+        Move(fit,"C_Horn",new Vector3(.820f,2.036300f,9.560f),deck);
+        Move(fit,"C_Wipers",new Vector3(.530f,2.034802f,9.850f),deck);
+        Move(fit,"C_Bell",new Vector3(.700f,Class150CabShapes.DeskTop,9.850f),deck);
+        Move(fit,"C_Sander",new Vector3(.870f,2.034802f,9.850f),deck);
         string[] lights={"C_Cab light","C_Headlights front","C_Headlights rear"};
-        for(int i=0;i<lights.Length;i++)Move(fit,lights[i],new Vector3(.580f+i*.170f,Class150CabShapes.SwitchY,Class150CabShapes.StripZ-.0033f),Quaternion.identity);
+        for(int i=0;i<lights.Length;i++)Move(fit,lights[i],new Vector3(.580f+i*.170f,Class150CabShapes.SwitchY,Class150CabShapes.StripZ+.0077f),Quaternion.identity);
+        // The stop button's head travels 10 mm, so it stays that far off its plate.
         foreach(string name in new[]{"C_Engine start","C_Engine stop"})
-        {var p=fit.Find(name).localPosition;p.x=Class150CabShapes.StartPlate-.0020f;Move(fit,name,p);}
+        {var p=fit.Find(name).localPosition;p.x=Class150CabShapes.StartPlate+(name=="C_Engine start"?.0040f:.0022f);Move(fit,name,p);}
         foreach(string name in new[]{"C_Electrics","C_Starter fuse"})
-        {var p=fit.Find(name).localPosition;p.x=.437239f;Move(fit,name,p);}
-        Move(fit,"C_Aux brake cutout",new Vector3(.424f,1.600f,9.260f),Quaternion.Euler(0,90,0));
+        {var p=fit.Find(name).localPosition;p.x=Class150CabShapes.CorridorPlate;Move(fit,name,p);}
+        Move(fit,"C_Aux brake cutout",new Vector3(.418f,1.600f,9.260f),Quaternion.Euler(0,90,0));
         PanelGauge(fit,"I_Reservoir",.575f,.065f);
         PanelGauge(fit,"I_RPM",.725f,.065f);
         PanelGauge(fit,"I_Brake pipe",.875f,.065f);

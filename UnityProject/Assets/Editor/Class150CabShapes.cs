@@ -143,8 +143,8 @@ public static class Class150CabShapes
         k.Material="Kick";for(int i=0;i<5;i++)k.Plate(slope,Kit.Rect(.9420f,.0340f+i*.0400f,1.0580f,.0480f+i*.0400f),null,.0320f,.0352f,0,.0010f);
         DeskPlates(k);
     }
-    // Engraved plates under the desk controls. They are thinner than the 2 mm
-    // the native bases stand off the desk, so nothing had to move.
+    // Engraved plates under the desk controls, .9 mm thick. Pivots pass through
+    // them into the desk; the handles that sweep over them stay clear.
     static void DeskPlates(Kit k)
     {
         var f=Kit.AlongY;const float n=DeskTop;

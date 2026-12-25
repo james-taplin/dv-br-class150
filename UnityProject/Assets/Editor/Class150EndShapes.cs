@@ -135,9 +135,12 @@ public static class Class150EndShapes
     static List<Vector2> FlatOutline(int side,float z,float inside,float extra)
     {
         // The same for the flat-ceilinged rooms ahead of it.
-        var p=new List<Vector2>();
-        foreach(float y in new[]{1.296f,1.3208f,1.4143f,1.5135f,3.2050f})p.Add(P(side*(LiningX(y,z)+extra),y));
-        foreach(var q in Cove())p.Add(P(side*Mathf.Min(q.x+extra,LiningX(3.205f,z)+extra),q.y+extra));
+        // The walls draw in with the nose but the coved ceiling runs on straight, so
+        // above the wall this follows the cove: a corner of daylight showed there.
+        var p=new List<Vector2>();const float brow=3.1990f;bool nose=Taper(brow,z)>.0005f;
+        foreach(float y in new[]{1.296f,1.3208f,1.4143f,1.5135f,nose?brow:3.2050f})p.Add(P(side*(LiningX(y,z)+extra),y));
+        if(nose)p.Add(P(side*(LiningX(3.205f)+.004f+extra),brow));
+        foreach(var q in Cove())p.Add(P(side*(q.x+extra),q.y+extra));
         p.Add(P(side*inside,Ceiling+extra));return p;
     }
     static List<Vector2> Cove(){return L(1.2220f,3.2900f,1.1600f,3.3860f,1.0720f,3.4480f,.9750f,Ceiling);}
@@ -607,6 +610,8 @@ public static class Class150EndShapes
         k.Material="Rubber";
         k.Sweep(AcrossCar,hole,true,L(-.0060f,10.2590f,.0060f,10.2575f,.0060f,10.2650f,-.0060f,10.2650f));
         k.Material="Laminate";k.Box(new Vector3(-Corridor-.004f,3.3560f,10.1700f),new Vector3(Corridor+.004f,Ceiling+.045f,10.2600f),.0030f);
+        // The ceiling stops 10 mm short of that panel; this closes the slit from above.
+        k.Box(new Vector3(-Corridor-.004f,Ceiling+.0010f,10.1500f),new Vector3(Corridor+.004f,Ceiling+.0440f,10.1720f),.0010f);
         Sign(k,0,3.4130f,10.1700f,-1,.300f,.092f,Doors.Print.Exit);
         Step(k,10.1100f,10.2600f,-1,Corridor+.004f,-.3440f,.3530f);
     }
