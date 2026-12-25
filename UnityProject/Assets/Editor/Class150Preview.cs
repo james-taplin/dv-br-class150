@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Security.Cryptography;
+using CCL.Types;
 using CCL.Types.Proxies.Resources;
 using CCL.Types.Components;
 using CCL.Types.Proxies.Indicators;
@@ -70,6 +71,7 @@ public static class Class150Preview
             foreach(var entry in Data.meshes)Meshes[entry.name]=LoadMesh(entry);
             foreach(var entry in Data.materials)Materials[entry.name]=LoadMaterial(entry);
             var a=CloneCar("a",Vector3.zero);var b=CloneCar("b",new Vector3(0,0,-21.3913f));
+            Class150Gangway.Couple(a,b,CouplerDirection.Rear,CouplerDirection.Front);
             if(Environment.GetEnvironmentVariable("CLASS150_PREVIEW_FIT_TRIAL")=="1")
             { ApplyFittingTrial(a);ApplyFittingTrial(b);DumpFittingGeometry(a,"A");DumpFittingGeometry(b,"B");Notes.Add("CLONE ONLY FITTING TRIAL: complete native controls fitting, correct native lever planes, rearward partition+80. Source prefabs unchanged."); }
             ValidateDoorHinges(a,"A");ValidateDoorHinges(b,"B");
@@ -297,7 +299,7 @@ public static class Class150Preview
         // proxies are metadata and must not be executed during static rendering.
         PreviewPlaques(root);PreviewInfoBoards(root);
         SetGaugePreviewPoses(root,letter.ToUpperInvariant());
-        foreach(var script in root.GetComponentsInChildren<MonoBehaviour>(true))Object.DestroyImmediate(script);
+        foreach(var script in root.GetComponentsInChildren<MonoBehaviour>(true))if(!(script is CoupledAttachment||script is CoupledAttachmentTag))Object.DestroyImmediate(script);
         foreach(var light in root.GetComponentsInChildren<Light>(true))light.enabled=false;
         Notes.Add(letter.ToUpperInvariant()+": resolved "+resolved+" stock mesh placeholders; retained authored custom bogie and filled empty stock DH4 bogie markers.");
         return root;
@@ -410,6 +412,14 @@ public static class Class150Preview
                 cars[i].transform.Find("[interior LOD]").gameObject.SetActive(flags.Contains("noint"));
                 foreach(var door in doors.Where(d=>d.car==(i==0?"A":"B")))PreviewDoorPose(Named(cars[i],"Door_"+Class150Access.DoorName(door)),door,phase);
             }
+            // join:Front:Rear:yaw stands that end of car b against that end of car a.
+            var join=flags.FirstOrDefault(f=>f.StartsWith("join:"));var at=join?.Split(':');
+            CouplerDirection End(string name)=>(CouplerDirection)Enum.Parse(typeof(CouplerDirection),name);
+            var here=join==null?CouplerDirection.Rear:End(at[1]);var there=join==null?CouplerDirection.Front:End(at[2]);
+            Class150Gangway.Place(a.transform,here,b.transform,there,0,new Vector3(0,at!=null&&at.Length>3?float.Parse(at[3],System.Globalization.CultureInfo.InvariantCulture):0,0));
+            if(join==null)b.transform.SetPositionAndRotation(new Vector3(0,0,-21.3913f),Quaternion.identity);if(join==null)a.transform.rotation=Quaternion.identity;
+            Class150Gangway.Couple(a,b,here,there);
+            StandInTunnels(cars);
             sun.intensity=night?0:sunlight;RenderSettings.ambientLight=night?new Color(.018f,.022f,.03f):ambient;
             var frame=cars[which].transform.Find("Model/Class150Body");
             Render(camera,first+word[0]+".png",frame.TransformPoint(new Vector3(n[0],n[1],n[2])),frame.TransformPoint(new Vector3(n[3],n[4],n[5])),flags.Contains("ortho"),n[6]);
@@ -424,6 +434,18 @@ public static class Class150Preview
         }
         File.WriteAllLines(Output+"/parts.tsv",parts);
         if(Environment.GetEnvironmentVariable("CLASS150_DUMP")!=null)for(int i=0;i<2;i++){cars[i].SetActive(true);Class150MeshDump.Write(Output+"/"+"ab"[i]+".bin",cars[i]);}
+    }
+    // The editor bends a skin once a frame, and all pictures share one frame, so
+    // each picture gets plain copies baked from where the bones are now.
+    static void StandInTunnels(GameObject[] cars)
+    {
+        foreach(var skin in cars.SelectMany(c=>c.GetComponentsInChildren<SkinnedMeshRenderer>(true)))
+        {
+            var old=skin.transform.Find("stand-in");if(old){Object.DestroyImmediate(old.GetComponent<MeshFilter>().sharedMesh);Object.DestroyImmediate(old.gameObject);}
+            skin.enabled=false;if(skin.rootBone.localScale==Vector3.zero)continue;
+            var mesh=new Mesh();skin.BakeMesh(mesh);var copy=new GameObject("stand-in");copy.transform.SetParent(skin.transform,false);
+            copy.AddComponent<MeshFilter>().sharedMesh=mesh;copy.AddComponent<MeshRenderer>().sharedMaterials=skin.sharedMaterials;
+        }
     }
     static void ForceFullDetail(GameObject root)
     {

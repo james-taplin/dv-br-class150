@@ -30,7 +30,7 @@ using Object = UnityEngine.Object;
 // and cab face -Z inside an otherwise identically oriented physics root.
 public static class Class150Build
 {
-    public const string PackVersion = "0.1.27";
+    public const string PackVersion = "1.0.0";
     static string Root => Class150Paths.Work;
     const string Generated = "Assets/Class150/Generated";
     const float BogieZ = 7.4379835f, WheelRadius = .536f;
@@ -964,6 +964,12 @@ public static class Class150Build
         AddDryVolumes(car.transform,second);
         var rain=Volume(car.transform,"Glass rendering volume");
         rain.gameObject.AddComponent<CCL.Types.Proxies.VFX.WindowDropletsGrabPassProxy>().trigger=rain;
+
+        // Marks the inside of the car for mods that look for it, as DV CAT does.
+        // It reaches the middle of the gangway at each end, so a coupled train
+        // is covered without a gap. Rain and sound have volumes of their own.
+        var inside=Box(Child(car.transform,"[internal area]",new Vector3(0,2.47f,0)),Vector3.zero,new Vector3(2.68f,2.36f,21.4f));
+        inside.isTrigger=true;inside.enabled=false;
 
         // DV's door-aware switcher only queries external interactables. These
         // doors live in persistent interior physics. Each native port slider

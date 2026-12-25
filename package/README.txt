@@ -26,7 +26,8 @@ DRIVING
 
 SEATED PASSENGERS (OPTIONAL)
 Install DV People, then copy the 16 files from the passengers folder of this mod
-into Derail Valley\Mods\DV_People\PassengerCars and restart the game.
+into Derail Valley\Mods\DV_People\PassengerCars and restart the game. Copy them
+again when you update this mod.
 
 CREDIT
 Adapted from "Train - Class 150 DMU Transport for Wales" by timblewee, CC BY 4.0.

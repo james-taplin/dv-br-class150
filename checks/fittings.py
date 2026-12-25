@@ -37,7 +37,8 @@ check('licence DH4',all(types[c]['GeneralLicense']=='DH4' for c in cars),[types[
 check('MU cable',all(liveries[c]['HasMUCable'] for c in cars))
 check('station spawning still off (on hold)',not any(liveries[c]['LocoSpawnGroups'] for c in cars))
 hidden=[(path(d['m_GameObject']['m_PathID']),d['HideWhenUncoupled']) for d in C['CoupledAttachment']]
-check('gangway cover and floor hide when parted',sum(h for _,h in hidden)==2,hidden)
+# each car: a cover and a bend point for either end against either end of the other car; the four far ends only follow
+check('gangway tunnels hide when parted',all([sum(1 for p,h in hidden if p.startswith(c+'_template/') and h==w) for w in(1,0)]==[8,4] for c in cars),hidden)
 terms={}
 for d in C['ExtraTranslations']:
     for k,v in d.items():

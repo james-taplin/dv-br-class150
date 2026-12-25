@@ -31,9 +31,10 @@ case "$step" in
 build)   [ -n "$1" ] && [ ! -e "$1" ] || { echo "give a new folder"; exit 1; }; [ -d "$PROJECT/Assets/CarCreator" ] || { echo "import CCL's CarCreator into UnityProject first"; exit 1; }
          mkdir -p "$1"; out="$(realpath "$1")"; export CLASS150_BUILD_OUT="$(cygpath -m "$out")" CLASS150_WORK="$(cygpath -m "$out/work")"
          unity_ Class150Build.Run "$out/unity.log"; code=$?; grep -a "PASS\|Exception" "$out/build_report.txt"; cat "$out/result.json"; echo; exit $code ;;
-check)   out="$(cygpath -m "$(realpath "$1")")"; b="$out/dvrt_class150/ccl_bundle"; mkdir -p "$out/checks"; cd "$HERE/checks" || exit 1; pids=(); names=(bundle dry fittings); bad=0
+check)   out="$(cygpath -m "$(realpath "$1")")"; b="$out/dvrt_class150/ccl_bundle"; mkdir -p "$out/checks"; cd "$HERE/checks" || exit 1; pids=(); names=(bundle dry fittings tunnels inside); bad=0
          python bundle.py "$b" "$out/checks" > "$out/checks/bundle.log" 2>&1 & pids+=($!); python dry.py "$b" "$out/checks" > "$out/checks/dry.log" 2>&1 & pids+=($!); python fittings.py "$b" "$out/checks/fittings.json" > "$out/checks/fittings.log" 2>&1 & pids+=($!)
-         for i in 0 1 2; do if wait "${pids[$i]}"; then echo "PASS ${names[$i]}"; else echo "FAIL ${names[$i]}, see $out/checks/${names[$i]}.log"; bad=1; fi; done; exit $bad ;;
+         python tunnels.py "$b" "$out/checks/tunnels.json" > "$out/checks/tunnels.log" 2>&1 & pids+=($!); python inside.py "$b" "$out/checks/inside.json" > "$out/checks/inside.log" 2>&1 & pids+=($!)
+         for i in 0 1 2 3 4; do if wait "${pids[$i]}"; then echo "PASS ${names[$i]}"; else echo "FAIL ${names[$i]}, see $out/checks/${names[$i]}.log"; bad=1; fi; done; exit $bad ;;
 drive)   out="$(realpath "$1")"; mkdir -p "$out/drive"; CLASS150_DRIVE_OUT="$(cygpath -m "$out/drive")" unity_ Class150DriveProbe.RunFromCommandLine "$out/drive/unity.log"; code=$?; [ $code = 0 ] && echo "PASS drive" || echo "FAIL drive"; exit $code ;;
 helper)  helper_ "$1" ;;
 test)    t="$HERE/build/test"; mkdir -p "$t"; "$CSC" -nologo -target:exe "-out:$(win "$t/RadioSpawnTests.exe")" "$(win "$HERE/runtime/Main.cs")" "$(win "$HERE/runtime/tests/GameApiStubs.cs")" "$(win "$HERE/runtime/tests/RadioSpawnTests.cs")" && "$t/RadioSpawnTests.exe" ;;
