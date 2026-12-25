@@ -1,0 +1,191 @@
+{
+  "profileId": "dvrt_class150_b",
+  "carNames": [
+    "dvrt_class150_b"
+  ],
+  "carTypes": [],
+  "geometry": {
+    "door1Approach": [
+      -2.25,
+      1.29643,
+      -3.727998257
+    ],
+    "door1Threshold": [
+      -1.36,
+      1.29643,
+      -3.727998257
+    ],
+    "door2Approach": [
+      2.25,
+      1.29643,
+      -3.727998257
+    ],
+    "door2Threshold": [
+      1.36,
+      1.29643,
+      -3.727998257
+    ],
+    "door3Approach": [
+      -2.25,
+      1.29643,
+      3.636437893
+    ],
+    "door3Threshold": [
+      -1.36,
+      1.29643,
+      3.636437893
+    ],
+    "door4Approach": [
+      2.25,
+      1.29643,
+      3.636437893
+    ],
+    "door4Threshold": [
+      1.36,
+      1.29643,
+      3.636437893
+    ],
+    "vestibuleA": [
+      0,
+      1.29643,
+      -3.727998257
+    ],
+    "vestibuleB": [
+      0,
+      1.29643,
+      3.636437893
+    ],
+    "corridorCentre": [
+      0,
+      1.29643,
+      0
+    ]
+  },
+  "behaviour": {
+    "stepHeightThreshold": 0.4,
+    "disablePassengerAvoidanceInCorridor": false
+  },
+  "doors": [],
+  "seats": [
+    {
+      "localPosition": [
+        1.016745,
+        1.29643,
+        -5.211811
+      ],
+      "localRotation": [
+        0,
+        270.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        1.016631,
+        1.29643,
+        -7.354239
+      ],
+      "localRotation": [
+        0,
+        270.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        0.629312,
+        1.29643,
+        1.143803
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        0.629311,
+        1.29643,
+        -0.632626
+      ],
+      "localRotation": [
+        0,
+        360.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        0.62931,
+        1.29643,
+        -2.536684
+      ],
+      "localRotation": [
+        0,
+        360.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -1.091659,
+        1.29643,
+        -0.863379
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -1.096622,
+        1.29643,
+        1.009027
+      ],
+      "localRotation": [
+        0,
+        360.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -1.069274,
+        1.29643,
+        6.819296
+      ],
+      "localRotation": [
+        0,
+        360.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -0.618026,
+        1.29643,
+        4.915123
+      ],
+      "localRotation": [
+        0,
+        360.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -1.091661,
+        1.29643,
+        -5.686066
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    }
+  ]
+}

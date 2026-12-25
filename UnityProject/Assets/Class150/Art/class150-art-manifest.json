@@ -1,0 +1,1800 @@
+{
+  "art_revision": "2026-10-12-rearward-partition-80",
+  "branding": "Derail Valley Railway Transport exact Arial Narrow typography; source maker/operator marks removed from visible artwork.",
+  "prepared_from": "Class 150 TFW DMU 1.blend",
+  "source_sha256": "61cfe27d4a277f87dc732818042126f0d87b558f0a475294f2f34f51aa635336",
+  "source_preserved": true,
+  "units": "metres",
+  "unity_axes": {
+    "x": "lateral right",
+    "y": "up",
+    "z": "cab forward"
+  },
+  "source_rail_plane_z": 0.20714354515075684,
+  "rail_plane_reason": "Lowest source tyre geometry; chosen source contact baseline, not a surveyed real rail surface.",
+  "source_transform": {
+    "A": "Unity (-x, z-0.207143545, -y)",
+    "B": "Unity (x+0.017371237, z-0.207143545, y-21.164561749)"
+  },
+  "unity_import_evidence": "Actual Unity 2019 FBX import mirrors X. Old mismatched pivots produced leaf local offsets +/-2.68m; corrected records agree with imported leaf object origins.",
+  "recommended_bogie_longitudinal_centres": [
+    -7.437983513,
+    7.437983513
+  ],
+  "bogie_frames": {
+    "implementation": "Supported stock DH4 bogies; original frames are reference only outside Unity Art.",
+    "front_reference": "build/prepared/bogie-reference/Class150_BogieFrameFront.fbx",
+    "rear_reference": "build/prepared/bogie-reference/Class150_BogieFrameRear.fbx",
+    "source_wheel_radius": 0.551125884,
+    "recommended_axle_y": 0.551125884,
+    "source_axle_local_z": [
+      -1.346718788,
+      1.346718788
+    ],
+    "native_DH4_axle_y": 0.535982788,
+    "native_DH4_axle_local_z": [
+      -1.1,
+      1.1
+    ],
+    "native_marker_y": 0,
+    "frame_asset_origin": "Bogie pivot at axle plane; z=0 at source bogie longitudinal centre.",
+    "removed_tyres": [
+      {
+        "min": [
+          0.7028372287750244,
+          -6.644461631774902,
+          0.20714354515075684
+        ],
+        "max": [
+          0.8681826591491699,
+          -5.542209625244141,
+          1.3093953132629395
+        ],
+        "vertices": 912
+      },
+      {
+        "min": [
+          0.7028380632400513,
+          -9.337897300720215,
+          0.20714354515075684
+        ],
+        "max": [
+          0.8681834936141968,
+          -8.23564624786377,
+          1.3093953132629395
+        ],
+        "vertices": 912
+      },
+      {
+        "min": [
+          -0.8681826591491699,
+          -6.644461631774902,
+          0.20714354515075684
+        ],
+        "max": [
+          -0.7028372287750244,
+          -5.542209625244141,
+          1.3093953132629395
+        ],
+        "vertices": 912
+      },
+      {
+        "min": [
+          -0.8681834936141968,
+          -9.337897300720215,
+          0.20714354515075684
+        ],
+        "max": [
+          -0.7028380632400513,
+          -8.23564624786377,
+          1.3093953132629395
+        ],
+        "vertices": 912
+      },
+      {
+        "min": [
+          0.7028372287750244,
+          5.542209625244141,
+          0.20714354515075684
+        ],
+        "max": [
+          0.8681826591491699,
+          6.644461631774902,
+          1.3093953132629395
+        ],
+        "vertices": 912
+      },
+      {
+        "min": [
+          0.7028380632400513,
+          8.23564624786377,
+          0.20714354515075684
+        ],
+        "max": [
+          0.8681834936141968,
+          9.337897300720215,
+          1.3093953132629395
+        ],
+        "vertices": 912
+      },
+      {
+        "min": [
+          -0.8681826591491699,
+          5.542209625244141,
+          0.20714354515075684
+        ],
+        "max": [
+          -0.7028372287750244,
+          6.644461631774902,
+          1.3093953132629395
+        ],
+        "vertices": 912
+      },
+      {
+        "min": [
+          -0.8681834936141968,
+          8.23564624786377,
+          0.20714354515075684
+        ],
+        "max": [
+          -0.7028380632400513,
+          9.337897300720215,
+          1.3093953132629395
+        ],
+        "vertices": 912
+      }
+    ]
+  },
+  "bogie_centres_basis": "Midpoints of source Bogies connected frame geometry longitudinal bounds; native DE2 anchor y must be verified separately.",
+  "source_triangles_without_bogies": {
+    "A": 253449,
+    "B": 224864
+  },
+  "removed": [
+    "Camera",
+    "My Name",
+    "Bogies",
+    "Camera.001",
+    "My Name.001",
+    "Bogies.001",
+    "Headlights",
+    "Rear Lights",
+    "Rear Lights.001",
+    "TFW Logo",
+    "Text.001",
+    "Text.002",
+    "Text",
+    "Text.003",
+    "Text.004",
+    "Text.005"
+  ],
+  "objects": [
+    {
+      "source": "Placename",
+      "car": "A",
+      "node": "A_Placename",
+      "source_triangles": 12
+    },
+    {
+      "source": "Window Surrounds",
+      "car": "A",
+      "node": "A_WindowSurrounds",
+      "source_triangles": 8800
+    },
+    {
+      "source": "External Bits",
+      "car": "A",
+      "node": "A_ExternalBits",
+      "source_triangles": 31030
+    },
+    {
+      "source": "Spoiler",
+      "car": "A",
+      "node": "A_Spoiler",
+      "source_triangles": 5556
+    },
+    {
+      "source": "Main Body",
+      "car": "A",
+      "node": "A_MainBody",
+      "source_triangles": 23434
+    },
+    {
+      "source": "Corridor Doors",
+      "car": "A",
+      "node": "A_CorridorDoors",
+      "source_triangles": 22026
+    },
+    {
+      "source": "Undercarriage",
+      "car": "A",
+      "node": "A_Undercarriage",
+      "source_triangles": 77934
+    },
+    {
+      "source": "Interior",
+      "car": "A",
+      "node": "A_Interior",
+      "source_triangles": 63822
+    },
+    {
+      "source": "Roof Decals",
+      "car": "A",
+      "node": "A_RoofDecals",
+      "source_triangles": 3136
+    },
+    {
+      "source": "Roof Detail",
+      "car": "A",
+      "node": "A_RoofDetail",
+      "source_triangles": 664
+    },
+    {
+      "source": "Windscreen Wipers",
+      "car": "A",
+      "node": "A_WindscreenWipers",
+      "source_triangles": 1864
+    },
+    {
+      "source": "C1.001",
+      "car": "A",
+      "node": "A_C1",
+      "source_triangles": 114
+    },
+    {
+      "source": "Caution.002",
+      "car": "A",
+      "node": "A_Caution",
+      "source_triangles": 4
+    },
+    {
+      "source": "Caution.001",
+      "car": "A",
+      "node": "A_Caution.001",
+      "source_triangles": 2
+    },
+    {
+      "source": "Caution.003",
+      "car": "A",
+      "node": "A_Caution.002",
+      "source_triangles": 28
+    },
+    {
+      "source": "Caution.004",
+      "car": "A",
+      "node": "A_Caution.003",
+      "source_triangles": 28
+    },
+    {
+      "source": "Steps",
+      "car": "A",
+      "node": "A_Steps",
+      "source_triangles": 312
+    },
+    {
+      "source": "Door Surrounds",
+      "car": "A",
+      "node": "A_DoorSurrounds",
+      "source_triangles": 4160
+    },
+    {
+      "source": "Placename.001",
+      "car": "B",
+      "node": "B_Placename",
+      "source_triangles": 12
+    },
+    {
+      "source": "Window Surrounds.001",
+      "car": "B",
+      "node": "B_WindowSurrounds",
+      "source_triangles": 7920
+    },
+    {
+      "source": "External Bits.001",
+      "car": "B",
+      "node": "B_ExternalBits",
+      "source_triangles": 17782
+    },
+    {
+      "source": "Spoiler.001",
+      "car": "B",
+      "node": "B_Spoiler",
+      "source_triangles": 5556
+    },
+    {
+      "source": "Main Body.001",
+      "car": "B",
+      "node": "B_MainBody",
+      "source_triangles": 23226
+    },
+    {
+      "source": "Corridor Doors.001",
+      "car": "B",
+      "node": "B_CorridorDoors",
+      "source_triangles": 21870
+    },
+    {
+      "source": "Undercarriage.001",
+      "car": "B",
+      "node": "B_Undercarriage",
+      "source_triangles": 77934
+    },
+    {
+      "source": "Interior.001",
+      "car": "B",
+      "node": "B_Interior",
+      "source_triangles": 49632
+    },
+    {
+      "source": "Roof Decals.001",
+      "car": "B",
+      "node": "B_RoofDecals",
+      "source_triangles": 3136
+    },
+    {
+      "source": "Roof Details",
+      "car": "B",
+      "node": "B_RoofDetails",
+      "source_triangles": 664
+    },
+    {
+      "source": "Windscreen Wipers.001",
+      "car": "B",
+      "node": "B_WindscreenWipers",
+      "source_triangles": 1864
+    },
+    {
+      "source": "C1.002",
+      "car": "B",
+      "node": "B_C1",
+      "source_triangles": 384
+    },
+    {
+      "source": "C1.003",
+      "car": "B",
+      "node": "B_C1.001",
+      "source_triangles": 114
+    },
+    {
+      "source": "Caution.005",
+      "car": "B",
+      "node": "B_Caution",
+      "source_triangles": 4
+    },
+    {
+      "source": "Caution.006",
+      "car": "B",
+      "node": "B_Caution.001",
+      "source_triangles": 2
+    },
+    {
+      "source": "Caution.007",
+      "car": "B",
+      "node": "B_Caution.002",
+      "source_triangles": 28
+    },
+    {
+      "source": "Caution",
+      "car": "B",
+      "node": "B_Caution.003",
+      "source_triangles": 28
+    },
+    {
+      "source": "Steps.001",
+      "car": "B",
+      "node": "B_Steps",
+      "source_triangles": 312
+    },
+    {
+      "source": "Door Surrounds.001",
+      "car": "B",
+      "node": "B_DoorSurrounds",
+      "source_triangles": 4160
+    },
+    {
+      "source": "C1",
+      "car": "A",
+      "node": "A_C1.001",
+      "source_triangles": 443
+    },
+    {
+      "source": "Corridor Doors.002",
+      "car": "B",
+      "node": "B_CorridorDoors.001",
+      "source_triangles": 156
+    },
+    {
+      "source": "Plane.001",
+      "car": "B",
+      "node": "B_Plane",
+      "source_triangles": 960
+    },
+    {
+      "source": "Plane.002",
+      "car": "A",
+      "node": "A_Plane",
+      "source_triangles": 960
+    },
+    {
+      "source": "External Bits.003",
+      "car": "B",
+      "node": "B_ExternalBits.001",
+      "source_triangles": 4560
+    },
+    {
+      "source": "External Bits.002",
+      "car": "B",
+      "node": "B_ExternalBits.002",
+      "source_triangles": 4560
+    },
+    {
+      "source": "External Bits.004",
+      "car": "A",
+      "node": "A_ExternalBits.001",
+      "source_triangles": 4560
+    },
+    {
+      "source": "External Bits.005",
+      "car": "A",
+      "node": "A_ExternalBits.002",
+      "source_triangles": 4560
+    }
+  ],
+  "doors": [
+    {
+      "car": "A",
+      "kind": "cab-exterior",
+      "side": "Left",
+      "source_blender_side": "Right",
+      "node": "LOD0_A_CabDoorLeft",
+      "pivot_unity": [
+        -1.340000033378601,
+        1.296356439590454,
+        8.729999542236328
+      ],
+      "bounds_unity_min": [
+        -1.5,
+        1.296356455,
+        8.05
+      ],
+      "bounds_unity_max": [
+        -1.1800000000000002,
+        3.2438564548492432,
+        8.73
+      ],
+      "closed_yaw": 0,
+      "open_yaw": 105,
+      "source": "Source Main Body / Interior / External Bits faces clipped to door frame."
+    },
+    {
+      "car": "A",
+      "kind": "cab-exterior",
+      "side": "Right",
+      "source_blender_side": "Left",
+      "node": "LOD0_A_CabDoorRight",
+      "pivot_unity": [
+        1.340000033378601,
+        1.296356439590454,
+        8.729999542236328
+      ],
+      "bounds_unity_min": [
+        1.1800000000000002,
+        1.296356455,
+        8.05
+      ],
+      "bounds_unity_max": [
+        1.5,
+        3.2438564548492432,
+        8.73
+      ],
+      "closed_yaw": 0,
+      "open_yaw": -105,
+      "source": "Source Main Body / Interior / External Bits faces clipped to door frame."
+    },
+    {
+      "car": "A",
+      "kind": "cab-partition",
+      "node": "LOD0_A_CabPartitionDoor",
+      "pivot_unity": [
+        -1.225000023841858,
+        1.296356439590454,
+        8.829850196838379
+      ],
+      "bounds_unity_min": [
+        -1.225,
+        1.2963564548492432,
+        8.81
+      ],
+      "bounds_unity_max": [
+        -0.455,
+        3.212856454849243,
+        8.85
+      ],
+      "closed_yaw": 0,
+      "open_yaw": 80,
+      "source": "Source rear Wall cut to make explicit usable partition door."
+    },
+    {
+      "car": "B",
+      "kind": "cab-exterior",
+      "side": "Left",
+      "source_blender_side": "Right",
+      "node": "LOD0_B_CabDoorLeft",
+      "pivot_unity": [
+        -1.340000033378601,
+        1.296356439590454,
+        8.729999542236328
+      ],
+      "bounds_unity_min": [
+        -1.5,
+        1.296356455,
+        8.05
+      ],
+      "bounds_unity_max": [
+        -1.1800000000000002,
+        3.2438564548492432,
+        8.73
+      ],
+      "closed_yaw": 0,
+      "open_yaw": 105,
+      "source": "Source Main Body / Interior / External Bits faces clipped to door frame."
+    },
+    {
+      "car": "B",
+      "kind": "cab-exterior",
+      "side": "Right",
+      "source_blender_side": "Left",
+      "node": "LOD0_B_CabDoorRight",
+      "pivot_unity": [
+        1.340000033378601,
+        1.296356439590454,
+        8.729999542236328
+      ],
+      "bounds_unity_min": [
+        1.1800000000000002,
+        1.296356455,
+        8.05
+      ],
+      "bounds_unity_max": [
+        1.5,
+        3.2438564548492432,
+        8.73
+      ],
+      "closed_yaw": 0,
+      "open_yaw": -105,
+      "source": "Source Main Body / Interior / External Bits faces clipped to door frame."
+    },
+    {
+      "car": "B",
+      "kind": "cab-partition",
+      "node": "LOD0_B_CabPartitionDoor",
+      "pivot_unity": [
+        -1.225000023841858,
+        1.296356439590454,
+        8.829850196838379
+      ],
+      "bounds_unity_min": [
+        -1.225,
+        1.2963564548492432,
+        8.81
+      ],
+      "bounds_unity_max": [
+        -0.455,
+        3.212856454849243,
+        8.85
+      ],
+      "closed_yaw": 0,
+      "open_yaw": 80,
+      "source": "Source rear Wall cut to make explicit usable partition door."
+    }
+  ],
+  "cab": {
+    "floor_y": 1.2964320178492432,
+    "driver_compartment_min": [
+      -1.315,
+      1.2964320178492432,
+      8.82985
+    ],
+    "driver_compartment_max": [
+      -0.407,
+      3.8139650818492434,
+      10.1827
+    ],
+    "driver_stance": [
+      -0.85,
+      1.2964320178492432,
+      9.1
+    ],
+    "console_centre": [
+      -0.85,
+      2.2,
+      9.82
+    ],
+    "central_gangway_x": [
+      -0.4,
+      0.4
+    ],
+    "cab_rear_wall_z": 8.82985
+  },
+  "exports": [
+    {
+      "triangles": 129666,
+      "vertices": 68509,
+      "bounds_min": [
+        -1.4768850803375244,
+        0.25052177906036377,
+        -10.747395515441895
+      ],
+      "bounds_max": [
+        1.4768850803375244,
+        4.10221004486084,
+        10.64354133605957
+      ],
+      "car": "A",
+      "lod": 0,
+      "path": "Assets/Class150/Art/Class150_A.fbx",
+      "sha256": "207928df81a3786b6d07ddd43cba67b9f5829912fdbfafabec10fea53dd5f80a",
+      "nodes": [
+        "LOD0_A_Placename",
+        "LOD0_A_WindowSurrounds",
+        "LOD0_A_ExternalBits",
+        "LOD0_A_Spoiler",
+        "LOD0_A_MainBody",
+        "LOD0_A_CorridorDoors",
+        "LOD0_A_Undercarriage",
+        "LOD0_A_Interior",
+        "LOD0_A_RoofDecals",
+        "LOD0_A_RoofDetail",
+        "LOD0_A_WindscreenWipers",
+        "LOD0_A_C1",
+        "LOD0_A_Caution",
+        "LOD0_A_Caution.001",
+        "LOD0_A_Caution.002",
+        "LOD0_A_Caution.003",
+        "LOD0_A_Steps",
+        "LOD0_A_DoorSurrounds",
+        "LOD0_A_C1.001",
+        "LOD0_A_Plane",
+        "LOD0_A_ExternalBits.001",
+        "LOD0_A_ExternalBits.002",
+        "LOD0_A_DVRTBrandLeft",
+        "LOD0_A_DVRTBrandRight",
+        "LOD0_A_CabDoorLeft",
+        "LOD0_A_CabDoorRight",
+        "LOD0_A_CabPartitionDoor"
+      ]
+    },
+    {
+      "triangles": 56569,
+      "vertices": 31380,
+      "bounds_min": [
+        -1.476885199546814,
+        0.24637268483638763,
+        -10.74885368347168
+      ],
+      "bounds_max": [
+        1.476885199546814,
+        4.102210521697998,
+        10.645000457763672
+      ],
+      "car": "A",
+      "lod": 1,
+      "path": "Assets/Class150/Art/Class150_A_LOD1.fbx",
+      "sha256": "4e91292fe7365bffba06f78b8c6bb1cad3c3c60dae3b9b1b06231a3dc4db8e81",
+      "nodes": [
+        "LOD1_A_Placename",
+        "LOD1_A_WindowSurrounds",
+        "LOD1_A_ExternalBits",
+        "LOD1_A_Spoiler",
+        "LOD1_A_MainBody",
+        "LOD1_A_CorridorDoors",
+        "LOD1_A_Undercarriage",
+        "LOD1_A_Interior",
+        "LOD1_A_RoofDecals",
+        "LOD1_A_RoofDetail",
+        "LOD1_A_WindscreenWipers",
+        "LOD1_A_C1",
+        "LOD1_A_Caution",
+        "LOD1_A_Caution.001",
+        "LOD1_A_Caution.002",
+        "LOD1_A_Caution.003",
+        "LOD1_A_Steps",
+        "LOD1_A_DoorSurrounds",
+        "LOD1_A_C1.001",
+        "LOD1_A_Plane",
+        "LOD1_A_ExternalBits.001",
+        "LOD1_A_ExternalBits.002",
+        "LOD1_A_DVRTBrandLeft",
+        "LOD1_A_DVRTBrandRight",
+        "LOD1_A_CabDoorLeft",
+        "LOD1_A_CabDoorRight",
+        "LOD1_A_CabPartitionDoor"
+      ]
+    },
+    {
+      "triangles": 25110,
+      "vertices": 14444,
+      "bounds_min": [
+        -1.4751449823379517,
+        0.24470269680023193,
+        -10.751798629760742
+      ],
+      "bounds_max": [
+        1.4751449823379517,
+        4.09689998626709,
+        10.647944450378418
+      ],
+      "car": "A",
+      "lod": 2,
+      "path": "Assets/Class150/Art/Class150_A_LOD2.fbx",
+      "sha256": "b2d9198f513172cfa1c84baf3b44873daddd02fd03e0649cf82c72762cd92f8a",
+      "nodes": [
+        "LOD2_A_WindowSurrounds",
+        "LOD2_A_ExternalBits",
+        "LOD2_A_Spoiler",
+        "LOD2_A_MainBody",
+        "LOD2_A_CorridorDoors",
+        "LOD2_A_Undercarriage",
+        "LOD2_A_RoofDecals",
+        "LOD2_A_RoofDetail",
+        "LOD2_A_Steps",
+        "LOD2_A_DoorSurrounds",
+        "LOD2_A_ExternalBits.001",
+        "LOD2_A_ExternalBits.002",
+        "LOD2_A_DVRTBrandLeft",
+        "LOD2_A_DVRTBrandRight",
+        "LOD2_A_CabDoorLeft",
+        "LOD2_A_CabDoorRight",
+        "LOD2_A_CabPartitionDoor"
+      ]
+    },
+    {
+      "triangles": 115425,
+      "vertices": 61279,
+      "bounds_min": [
+        -1.4768846035003662,
+        0.25052177906036377,
+        -10.747395515441895
+      ],
+      "bounds_max": [
+        1.4768859148025513,
+        4.10221004486084,
+        10.643542289733887
+      ],
+      "car": "B",
+      "lod": 0,
+      "path": "Assets/Class150/Art/Class150_B.fbx",
+      "sha256": "3ce012a009c156f82896ef55b6d25ceef8b4d1090a07a33eb0f8b11cf993fa35",
+      "nodes": [
+        "LOD0_B_Placename",
+        "LOD0_B_WindowSurrounds",
+        "LOD0_B_ExternalBits",
+        "LOD0_B_Spoiler",
+        "LOD0_B_MainBody",
+        "LOD0_B_CorridorDoors",
+        "LOD0_B_Undercarriage",
+        "LOD0_B_Interior",
+        "LOD0_B_RoofDecals",
+        "LOD0_B_RoofDetails",
+        "LOD0_B_WindscreenWipers",
+        "LOD0_B_C1",
+        "LOD0_B_C1.001",
+        "LOD0_B_Caution",
+        "LOD0_B_Caution.001",
+        "LOD0_B_Caution.002",
+        "LOD0_B_Caution.003",
+        "LOD0_B_Steps",
+        "LOD0_B_DoorSurrounds",
+        "LOD0_B_CorridorDoors.001",
+        "LOD0_B_Plane",
+        "LOD0_B_ExternalBits.001",
+        "LOD0_B_ExternalBits.002",
+        "LOD0_B_DVRTBrandLeft",
+        "LOD0_B_DVRTBrandRight",
+        "LOD0_B_CabDoorLeft",
+        "LOD0_B_CabDoorRight",
+        "LOD0_B_CabPartitionDoor"
+      ]
+    },
+    {
+      "triangles": 51297,
+      "vertices": 28648,
+      "bounds_min": [
+        -1.4768846035003662,
+        0.2514723539352417,
+        -10.74885368347168
+      ],
+      "bounds_max": [
+        1.4768860340118408,
+        4.102210521697998,
+        10.645001411437988
+      ],
+      "car": "B",
+      "lod": 1,
+      "path": "Assets/Class150/Art/Class150_B_LOD1.fbx",
+      "sha256": "cb0c73330113db7b8520f55af094743c2f53473740a30cede41e28a5504c27d9",
+      "nodes": [
+        "LOD1_B_Placename",
+        "LOD1_B_WindowSurrounds",
+        "LOD1_B_ExternalBits",
+        "LOD1_B_Spoiler",
+        "LOD1_B_MainBody",
+        "LOD1_B_CorridorDoors",
+        "LOD1_B_Undercarriage",
+        "LOD1_B_Interior",
+        "LOD1_B_RoofDecals",
+        "LOD1_B_RoofDetails",
+        "LOD1_B_WindscreenWipers",
+        "LOD1_B_C1",
+        "LOD1_B_C1.001",
+        "LOD1_B_Caution",
+        "LOD1_B_Caution.001",
+        "LOD1_B_Caution.002",
+        "LOD1_B_Caution.003",
+        "LOD1_B_Steps",
+        "LOD1_B_DoorSurrounds",
+        "LOD1_B_CorridorDoors.001",
+        "LOD1_B_Plane",
+        "LOD1_B_ExternalBits.001",
+        "LOD1_B_ExternalBits.002",
+        "LOD1_B_DVRTBrandLeft",
+        "LOD1_B_DVRTBrandRight",
+        "LOD1_B_CabDoorLeft",
+        "LOD1_B_CabDoorRight",
+        "LOD1_B_CabPartitionDoor"
+      ]
+    },
+    {
+      "triangles": 23277,
+      "vertices": 13489,
+      "bounds_min": [
+        -1.4759597778320312,
+        0.253073126077652,
+        -10.751798629760742
+      ],
+      "bounds_max": [
+        1.475961685180664,
+        4.09689998626709,
+        10.647945404052734
+      ],
+      "car": "B",
+      "lod": 2,
+      "path": "Assets/Class150/Art/Class150_B_LOD2.fbx",
+      "sha256": "fcf897c80c711a64cd967d2fcbadfd43de9856a5f7a6c2cbfe81737b0d9ceb7a",
+      "nodes": [
+        "LOD2_B_WindowSurrounds",
+        "LOD2_B_ExternalBits",
+        "LOD2_B_Spoiler",
+        "LOD2_B_MainBody",
+        "LOD2_B_CorridorDoors",
+        "LOD2_B_Undercarriage",
+        "LOD2_B_RoofDecals",
+        "LOD2_B_RoofDetails",
+        "LOD2_B_Steps",
+        "LOD2_B_DoorSurrounds",
+        "LOD2_B_CorridorDoors.001",
+        "LOD2_B_ExternalBits.001",
+        "LOD2_B_ExternalBits.002",
+        "LOD2_B_DVRTBrandLeft",
+        "LOD2_B_DVRTBrandRight",
+        "LOD2_B_CabDoorLeft",
+        "LOD2_B_CabDoorRight",
+        "LOD2_B_CabPartitionDoor"
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Black Plastic",
+      "color_linear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ],
+      "color_srgb": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Black Plastic.003",
+      "color_linear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ],
+      "color_srgb": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "blue",
+      "color_linear": [
+        0.0,
+        0.0014434438198804855,
+        0.15117795765399933,
+        1
+      ],
+      "color_srgb": [
+        0.0,
+        0.018649294152855874,
+        0.42514527242779454,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Body",
+      "color_linear": [
+        0.7516275644302368,
+        0.7516275644302368,
+        0.7516275644302368,
+        1
+      ],
+      "color_srgb": [
+        0.881670661410571,
+        0.881670661410571,
+        0.881670661410571,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.92,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Body Grey",
+      "color_linear": [
+        0.022043542936444283,
+        0.022043542936444283,
+        0.022043542936444283,
+        1
+      ],
+      "color_srgb": [
+        0.16025489779337793,
+        0.16025489779337793,
+        0.16025489779337793,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.92,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Body Red",
+      "color_linear": [
+        0.6514057517051697,
+        0.0,
+        0.001270163687877357,
+        1
+      ],
+      "color_srgb": [
+        0.8274510449008672,
+        0.0,
+        0.016410514847375452,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.92,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Button Silver",
+      "color_linear": [
+        0.5704762935638428,
+        0.5704762935638428,
+        0.5704762935638428,
+        1
+      ],
+      "color_srgb": [
+        0.7799967665420935,
+        0.7799967665420935,
+        0.7799967665420935,
+        1
+      ],
+      "metallic": 0.8846153616905212,
+      "smoothness": 0.8076923191547394,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Button Silver.001",
+      "color_linear": [
+        0.5704762935638428,
+        0.5704762935638428,
+        0.5704762935638428,
+        1
+      ],
+      "color_srgb": [
+        0.7799967665420935,
+        0.7799967665420935,
+        0.7799967665420935,
+        1
+      ],
+      "metallic": 0.8846153616905212,
+      "smoothness": 0.8076923191547394,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Carriage Logo",
+      "color_linear": [
+        0.3474247455596924,
+        0.31996455788612366,
+        0.2719908356666565,
+        1
+      ],
+      "color_srgb": [
+        0.6241167434528015,
+        0.6012131172933369,
+        0.5582676733520822,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.92,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Caution",
+      "color_linear": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1
+      ],
+      "color_srgb": [
+        0.9063317593127924,
+        0.9063317593127924,
+        0.9063317593127924,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "transparent": false,
+      "cutout": false,
+      "texture": "Assets/Class150/Art/Textures/Caution_Sign.png"
+    },
+    {
+      "name": "Copper",
+      "color_linear": [
+        0.07817959785461426,
+        0.023631680756807327,
+        0.007830985821783543,
+        1
+      ],
+      "color_srgb": [
+        0.30978871083581105,
+        0.1665857770851805,
+        0.08485434877852788,
+        1
+      ],
+      "metallic": 0.8846153616905212,
+      "smoothness": 0.3031468391418457,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Cream",
+      "color_linear": [
+        0.3474247455596924,
+        0.31996455788612366,
+        0.2719908356666565,
+        1
+      ],
+      "color_srgb": [
+        0.6241167434528015,
+        0.6012131172933369,
+        0.5582676733520822,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.92,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Dark Floor",
+      "color_linear": [
+        0.1317598819732666,
+        0.1317598819732666,
+        0.1317598819732666,
+        1
+      ],
+      "color_srgb": [
+        0.3984145562485459,
+        0.3984145562485459,
+        0.3984145562485459,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Dark Yellow",
+      "color_linear": [
+        0.06871834397315979,
+        0.02949822135269642,
+        0.003992166835814714,
+        1
+      ],
+      "color_srgb": [
+        0.2907000256081619,
+        0.18803419813406666,
+        0.0506224111493925,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Door Surround",
+      "color_linear": [
+        0.007193371187895536,
+        0.007193371187895536,
+        0.007193371187895536,
+        1
+      ],
+      "color_srgb": [
+        0.07999188317488964,
+        0.07999188317488964,
+        0.07999188317488964,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.19999998807907104,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Emergency White",
+      "color_linear": [
+        0.7011020183563232,
+        0.6444797515869141,
+        0.5457245707511902,
+        1
+      ],
+      "color_srgb": [
+        0.8549020291486326,
+        0.8235294513056428,
+        0.764705950809532,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.92,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Faded Glass",
+      "color_linear": [
+        0.8999999761581421,
+        0.8326345682144165,
+        0.8193730115890503,
+        0.35
+      ],
+      "color_srgb": [
+        0.9546871607410429,
+        0.9224813393088255,
+        0.9159640473988703,
+        0.35
+      ],
+      "metallic": 0,
+      "smoothness": 0,
+      "transparent": true,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Front Yellow",
+      "color_linear": [
+        0.8000000715255737,
+        0.3049079477787018,
+        0.021700747311115265,
+        1
+      ],
+      "color_srgb": [
+        0.906331789156457,
+        0.5881655438463379,
+        0.1588537714776831,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.92,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Frosted Glass",
+      "color_linear": [
+        0.3392108380794525,
+        0.3392108380794525,
+        0.3392108380794525,
+        0.6
+      ],
+      "color_srgb": [
+        0.617380086836042,
+        0.617380086836042,
+        0.617380086836042,
+        0.6
+      ],
+      "metallic": 0,
+      "smoothness": 0.92,
+      "transparent": true,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Glass",
+      "color_linear": [
+        1.0,
+        1.0,
+        1.0,
+        0.22
+      ],
+      "color_srgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999,
+        0.22
+      ],
+      "metallic": 0,
+      "smoothness": 0.92,
+      "transparent": true,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Light Floor",
+      "color_linear": [
+        0.39373353123664856,
+        0.39373353123664856,
+        0.39373353123664856,
+        1
+      ],
+      "color_srgb": [
+        0.6604623649281369,
+        0.6604623649281369,
+        0.6604623649281369,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Light White",
+      "color_linear": [
+        1.0,
+        1.0,
+        1.0,
+        1
+      ],
+      "color_srgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Material",
+      "color_linear": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1
+      ],
+      "color_srgb": [
+        0.9063317593127924,
+        0.9063317593127924,
+        0.9063317593127924,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Metallic Purple",
+      "color_linear": [
+        0.09853044152259827,
+        0.024437889456748962,
+        0.058856282383203506,
+        1
+      ],
+      "color_srgb": [
+        0.34670460005173737,
+        0.16970479136764824,
+        0.26909037806389186,
+        1
+      ],
+      "metallic": 0.7878788113594055,
+      "smoothness": 0.3333333134651184,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "No Smoking",
+      "color_linear": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1
+      ],
+      "color_srgb": [
+        0.9063317593127924,
+        0.9063317593127924,
+        0.9063317593127924,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Orange",
+      "color_linear": [
+        0.8000000715255737,
+        0.10020412504673004,
+        0.0,
+        1
+      ],
+      "color_srgb": [
+        0.906331789156457,
+        0.3495337804537847,
+        0.0,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.92,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Orange.001",
+      "color_linear": [
+        0.8000000715255737,
+        0.45004311203956604,
+        0.10900593549013138,
+        1
+      ],
+      "color_srgb": [
+        0.906331789156457,
+        0.7014409115133536,
+        0.36397684358771326,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.92,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Red",
+      "color_linear": [
+        0.4479832649230957,
+        0.0,
+        0.0011756597086787224,
+        1
+      ],
+      "color_srgb": [
+        0.6999963853327439,
+        0.0,
+        0.015189523436129093,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.92,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Red Glass",
+      "color_linear": [
+        1.0,
+        0.0,
+        0.002055936027318239,
+        1
+      ],
+      "color_srgb": [
+        0.9999999999999999,
+        0.0,
+        0.026562693472951652,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.92,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Reflector",
+      "color_linear": [
+        0.5704762935638428,
+        0.5704762935638428,
+        0.5704762935638428,
+        1
+      ],
+      "color_srgb": [
+        0.7799967665420935,
+        0.7799967665420935,
+        0.7799967665420935,
+        1
+      ],
+      "metallic": 1,
+      "smoothness": 0.92,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Roof Black",
+      "color_linear": [
+        0.007193371187895536,
+        0.007193371187895536,
+        0.007193371187895536,
+        1
+      ],
+      "color_srgb": [
+        0.07999188317488964,
+        0.07999188317488964,
+        0.07999188317488964,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.19999998807907104,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Roof Black.001",
+      "color_linear": [
+        0.007193371187895536,
+        0.007193371187895536,
+        0.007193371187895536,
+        1
+      ],
+      "color_srgb": [
+        0.07999188317488964,
+        0.07999188317488964,
+        0.07999188317488964,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.19999998807907104,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Roof Black.002",
+      "color_linear": [
+        0.007193371187895536,
+        0.007193371187895536,
+        0.007193371187895536,
+        1
+      ],
+      "color_srgb": [
+        0.07999188317488964,
+        0.07999188317488964,
+        0.07999188317488964,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.19999998807907104,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Seat Accent",
+      "color_linear": [
+        0.6514059901237488,
+        0.0,
+        0.0018188217654824257,
+        1
+      ],
+      "color_srgb": [
+        0.8274511794769367,
+        0.0,
+        0.02349917721003294,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.92,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Seat Blue",
+      "color_linear": [
+        0.04231142997741699,
+        0.04231142997741699,
+        0.04231142997741699,
+        1
+      ],
+      "color_srgb": [
+        0.22745103423196733,
+        0.22745103423196733,
+        0.22745103423196733,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.30000001192092896,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Silver Gold",
+      "color_linear": [
+        0.25717294216156006,
+        0.22768260538578033,
+        0.18310506641864777,
+        1
+      ],
+      "color_srgb": [
+        0.5441188586335128,
+        0.5144731225455264,
+        0.4650490133814548,
+        1
+      ],
+      "metallic": 0.8846153616905212,
+      "smoothness": 0.8076923191547394,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Silver Gold.001",
+      "color_linear": [
+        0.25717294216156006,
+        0.22768260538578033,
+        0.18310506641864777,
+        1
+      ],
+      "color_srgb": [
+        0.5441188586335128,
+        0.5144731225455264,
+        0.4650490133814548,
+        1
+      ],
+      "metallic": 0.8846153616905212,
+      "smoothness": 0.8076923191547394,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Wall",
+      "color_linear": [
+        0.44836875796318054,
+        0.44836875796318054,
+        0.44836875796318054,
+        1
+      ],
+      "color_srgb": [
+        0.7002670175012842,
+        0.7002670175012842,
+        0.7002670175012842,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.5,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Wheels",
+      "color_linear": [
+        0.012203835882246494,
+        0.0057391454465687275,
+        0.0,
+        1
+      ],
+      "color_srgb": [
+        0.1132516282220799,
+        0.0678680047832737,
+        0.0,
+        1
+      ],
+      "metallic": 0.8846153616905212,
+      "smoothness": 0.3031468391418457,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Wheels.001",
+      "color_linear": [
+        0.012203835882246494,
+        0.0057391454465687275,
+        0.0,
+        1
+      ],
+      "color_srgb": [
+        0.1132516282220799,
+        0.0678680047832737,
+        0.0,
+        1
+      ],
+      "metallic": 0.8846153616905212,
+      "smoothness": 0.3031468391418457,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Wheels.002",
+      "color_linear": [
+        0.012203835882246494,
+        0.0057391454465687275,
+        0.0,
+        1
+      ],
+      "color_srgb": [
+        0.1132516282220799,
+        0.0678680047832737,
+        0.0,
+        1
+      ],
+      "metallic": 0.8846153616905212,
+      "smoothness": 0.3031468391418457,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "Wheels.003",
+      "color_linear": [
+        0.012203835882246494,
+        0.0057391454465687275,
+        0.0,
+        1
+      ],
+      "color_srgb": [
+        0.1132516282220799,
+        0.0678680047832737,
+        0.0,
+        1
+      ],
+      "metallic": 0.8846153616905212,
+      "smoothness": 0.3031468391418457,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "White",
+      "color_linear": [
+        0.7011020183563232,
+        0.6444797515869141,
+        0.5457245707511902,
+        1
+      ],
+      "color_srgb": [
+        0.8549020291486326,
+        0.8235294513056428,
+        0.764705950809532,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.92,
+      "transparent": false,
+      "cutout": false,
+      "texture": null
+    },
+    {
+      "name": "DVRT Brand",
+      "color_linear": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "color_srgb": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "smoothness": 0.35,
+      "transparent": false,
+      "cutout": true,
+      "texture": "Assets/Class150/Art/Textures/DVRT_Brand.png"
+    }
+  ],
+  "textures": [
+    {
+      "image": "Caution Sign",
+      "path": "Assets/Class150/Art/Textures/Caution_Sign.png",
+      "dimensions": [
+        417,
+        500
+      ],
+      "sha256": "41e4d7fd00cd838fca9f3b69c69232bdd0b0f1b1d7db930e682b1a71603f9f68"
+    },
+    {
+      "image": "DVRT Brand",
+      "path": "Assets/Class150/Art/Textures/DVRT_Brand.png",
+      "dimensions": [
+        2400,
+        330
+      ],
+      "sha256": "b8f0e76406b07936eabe21e39238cdf37ab5b421b44adde5b70543fef3fdabc9"
+    }
+  ],
+  "differences": [
+    "Both source cars retained, with independently mapped geometry.",
+    "Car A source Interior 63822 triangles; B 49632, preserving distinct seating/interior details.",
+    "Car A External Bits 31030 triangles; B has 17782 plus two separate Light White fixtures.",
+    "Car B includes an additional TFW Logo mesh, different glazing detail and source front-end minor mesh differences."
+  ],
+  "limitations": [
+    "Procedural Blender grunge shader mixtures simplified to their principal color/metallic/roughness for supported Unity Standard materials.",
+    "No original static bogies exported. Runtime uses supported animated native bogies.",
+    "Source cabins are visual shells without a complete driveable control desk; native controls require separate supported implementation."
+  ],
+  "partition_swing_evidence": "Rearward+80deg, unchanged hinge/FBX. Forward-90 crosses cab controls during animation; rearward+90 touches closed exterior door inner grip. Offline triangle/slab audit0..80deg against static cabin geometry and106 exterior door poses found0 intersections on both cars. See evidence/offline-preview-fitting-trial-rearward/partition-rearward-80-triangle-audit.json; runtime interaction/collision untested."
+}

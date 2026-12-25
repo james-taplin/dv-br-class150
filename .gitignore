@@ -1,0 +1,26 @@
+# Unity caches
+UnityProject/Library/
+UnityProject/Temp/
+UnityProject/Logs/
+UnityProject/obj/
+UnityProject/UserSettings/
+*.csproj
+*.sln
+
+# Custom Car Loader's kit: import it yourself
+UnityProject/Assets/CarCreator/
+UnityProject/Assets/CarCreator.meta
+
+# Written by the build
+UnityProject/Assets/Class150/Generated/
+UnityProject/Assets/Class150/Generated.meta
+UnityProject/Assets/_CCL_CARS/
+UnityProject/Assets/_CCL_CARS.meta
+/build/
+/model/original/
+*.dll
+*.exe
+*.zip
+*.blend
+*.blend1
+__pycache__/

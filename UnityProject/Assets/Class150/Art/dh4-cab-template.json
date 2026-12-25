@@ -1,0 +1,1314 @@
+{
+  "donor": "Installed stock DH4",
+  "controls": [
+    {
+      "path": "/LocoDH4_Interior/LeftCluster/BrakeDynamic/C_BrakeDynamic",
+      "name": "C_BrakeDynamic",
+      "kind": "Lever",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mesh": {
+        "name": "dh4_lever_dynamic_brake",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "CapsuleCollider",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -1.1368683772161603e-13,
+            -5.960464477539063e-08,
+            5.684341886080802e-14,
+            1.0
+          ],
+          "center": [
+            0.0,
+            0.05999999865889549,
+            0.0
+          ],
+          "size": null,
+          "radius": 0.017999999225139618,
+          "height": 0.07999999821186066,
+          "direction": 0
+        }
+      ],
+      "grip": [
+        -0.03739999979734421,
+        0.06019999831914902,
+        0.0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "min": -20.0,
+      "max": 20.0,
+      "notches": 8
+    },
+    {
+      "path": "/LocoDH4_Interior/LeftCluster/Throttle/C_Throttle",
+      "name": "C_Throttle",
+      "kind": "Lever",
+      "rotation": [
+        -0.11085309088230133,
+        0.0,
+        0.0,
+        0.9938368201255798
+      ],
+      "mesh": {
+        "name": "dh4_lever_throttle",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "CapsuleCollider",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center": [
+            0.0,
+            0.12600000202655792,
+            0.0
+          ],
+          "size": null,
+          "radius": 0.019999999552965164,
+          "height": 0.10000000149011612,
+          "direction": 0
+        }
+      ],
+      "grip": [
+        -0.041099999099969864,
+        0.12620000541210175,
+        0.0
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "min": -20.0,
+      "max": 30.0,
+      "notches": 8
+    },
+    {
+      "path": "/LocoDH4_Interior/LeftCluster/Starter/C_Starter",
+      "name": "C_Starter",
+      "kind": "Button",
+      "rotation": [
+        0.7071070671081543,
+        0.0,
+        0.0,
+        0.7071065902709961
+      ],
+      "mesh": {
+        "name": "dh4_button_starter",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          -0.70710688829422,
+          -0.0,
+          -0.0,
+          0.7071067690849304
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "BoxCollider",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center": [
+            0.0,
+            -6.767201648987762e-17,
+            0.0012886589393019676
+          ],
+          "size": [
+            0.03622359782457352,
+            0.03622359782457352,
+            0.03364627808332443
+          ],
+          "radius": 0,
+          "height": 0,
+          "direction": 0
+        }
+      ],
+      "createRigidbody": true,
+      "useJoints": true,
+      "pushStrength": 0.5,
+      "linearLimit": 0.003000000026077032,
+      "pushLocalOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "isToggle": true,
+      "isTogglingBack": true
+    },
+    {
+      "path": "/LocoDH4_Interior/LeftCluster/Reverser/C_Reverser",
+      "name": "C_Reverser",
+      "kind": "Lever",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mesh": {
+        "name": "dh4_lever_reverser",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "CapsuleCollider",
+          "position": [
+            0.07450000196695328,
+            0.05609999969601631,
+            -0.0010000000474974513
+          ],
+          "rotation": [
+            -0.28978046774864197,
+            0.6383705139160156,
+            0.020823776721954346,
+            0.712795078754425
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": null,
+          "radius": 0.019999999552965164,
+          "height": 0.10000000149011612,
+          "direction": 2
+        }
+      ],
+      "grip": [
+        0.09960000216960907,
+        0.06889999657869339,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "min": -25.0,
+      "max": 65.0,
+      "notches": 3
+    },
+    {
+      "path": "/LocoDH4_Interior/LeftCluster/Horn/C_Horn",
+      "name": "C_Horn",
+      "kind": "Button",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mesh": {
+        "name": "dh4_button_horn",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "CapsuleCollider",
+          "position": [
+            0.0,
+            -0.0,
+            -0.04490000009536743
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.04500000178813934
+          ],
+          "size": null,
+          "radius": 0.02500000037252903,
+          "height": 0.06499999761581421,
+          "direction": 2
+        }
+      ],
+      "grip": [
+        0.0,
+        0.0,
+        -0.014399999752640724
+      ],
+      "createRigidbody": true,
+      "useJoints": true,
+      "pushStrength": 0.5,
+      "linearLimit": 0.003000000026077032,
+      "pushLocalOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "isToggle": true,
+      "isTogglingBack": true
+    },
+    {
+      "path": "/LocoDH4_Interior/LeftCluster/FuelCutoff/C_FuelCutoff",
+      "name": "C_FuelCutoff",
+      "kind": "Button",
+      "rotation": [
+        -0.7071067690849304,
+        0.0,
+        0.0,
+        0.7071068286895752
+      ],
+      "mesh": {
+        "name": "dh4_button_engine_stop",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.7071068286895752,
+          -0.0,
+          -0.0,
+          0.7071067690849304
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "BoxCollider",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.000477825291454792
+          ],
+          "size": [
+            0.05400000140070915,
+            0.05400000140070915,
+            0.0338372066617012
+          ],
+          "radius": 0,
+          "height": 0,
+          "direction": 0
+        }
+      ],
+      "createRigidbody": false,
+      "useJoints": false,
+      "pushStrength": 0.5,
+      "linearLimit": 0.003000000026077032,
+      "pushLocalOffset": [
+        0.0,
+        0.0,
+        -0.009999999776482582
+      ],
+      "isToggle": false,
+      "isTogglingBack": false
+    },
+    {
+      "path": "/LocoDH4_Interior/RightCluster/BrakeIndependent/C_BrakeIndependent",
+      "name": "C_BrakeIndependent",
+      "kind": "Lever",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mesh": {
+        "name": "dh4_lever_ind_brake",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "CapsuleCollider",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "center": [
+            -0.10999999940395355,
+            0.014499999582767487,
+            0.0
+          ],
+          "size": null,
+          "radius": 0.014000000432133675,
+          "height": 0.14000000059604645,
+          "direction": 0
+        }
+      ],
+      "grip": [
+        -0.17159999907016754,
+        0.012600000016391277,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "min": -20.0,
+      "max": 50.0,
+      "notches": 8
+    },
+    {
+      "path": "/LocoDH4_Interior/RightCluster/BrakeTrain/C_BrakeTrain",
+      "name": "C_BrakeTrain",
+      "kind": "Lever",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mesh": {
+        "name": "dh4_lever_train_brake",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "CapsuleCollider",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center": [
+            -0.14000000059604645,
+            0.01600000075995922,
+            0.0
+          ],
+          "size": null,
+          "radius": 0.017999999225139618,
+          "height": 0.14000000059604645,
+          "direction": 0
+        }
+      ],
+      "grip": [
+        -0.2021999955177307,
+        0.01810000091791153,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "min": -45.0,
+      "max": 25.0,
+      "notches": 12
+    },
+    {
+      "path": "/LocoDH4_Interior/RightCluster/BrakeIsolationValveInteriorBase/C_BrakeIsolationValve",
+      "name": "C_BrakeIsolationValve",
+      "kind": "Lever",
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        6.407498744920304e-07
+      ],
+      "mesh": null,
+      "colliders": [
+        {
+          "kind": "CapsuleCollider",
+          "position": [
+            0.05400000140070915,
+            0.0,
+            0.01759999990463257
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": null,
+          "radius": 0.019999999552965164,
+          "height": 0.15000000596046448,
+          "direction": 0
+        }
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "min": -90.0,
+      "max": 0.0,
+      "notches": 2
+    },
+    {
+      "path": "/LocoDH4_Interior/FrontCluster/HeadlightsFront/C_Headlights",
+      "name": "C_Headlights",
+      "kind": "Rotary",
+      "rotation": [
+        0.08715574443340302,
+        -2.5946929214000116e-24,
+        1.9352463063245457e-17,
+        0.9961947202682495
+      ],
+      "mesh": {
+        "name": "dh4_switch_headlights_F",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "SphereCollider",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": null,
+          "radius": 0.029999999329447746,
+          "height": 0,
+          "direction": 0
+        }
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "min": -90.0,
+      "max": 135.0,
+      "notches": 6
+    },
+    {
+      "path": "/LocoDH4_Interior/FrontCluster/HeadlightsRear/C_Headlights",
+      "name": "C_Headlights",
+      "kind": "Rotary",
+      "rotation": [
+        0.08715574443340302,
+        -2.5946929214000116e-24,
+        1.9352463063245457e-17,
+        0.9961947202682495
+      ],
+      "mesh": {
+        "name": "dh4_switch_headlights_R",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "SphereCollider",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": null,
+          "radius": 0.029999999329447746,
+          "height": 0,
+          "direction": 0
+        }
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "min": -90.0,
+      "max": 135.0,
+      "notches": 6
+    },
+    {
+      "path": "/LocoDH4_Interior/FrontCluster/CablLights/C_CabLights",
+      "name": "C_CabLights",
+      "kind": "Rotary",
+      "rotation": [
+        0.08715574443340302,
+        -2.5946929214000116e-24,
+        1.9352463063245457e-17,
+        0.9961947202682495
+      ],
+      "mesh": {
+        "name": "dh4_switch_cab_lights",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "SphereCollider",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": null,
+          "radius": 0.029999999329447746,
+          "height": 0,
+          "direction": 0
+        }
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "min": 0.0,
+      "max": 90.0,
+      "notches": 3
+    },
+    {
+      "path": "/LocoDH4_Interior/FrontCluster/Wipers/C_Wipers",
+      "name": "C_Wipers",
+      "kind": "Rotary",
+      "rotation": [
+        0.08715574443340302,
+        -2.5946929214000116e-24,
+        1.9352463063245457e-17,
+        0.9961947202682495
+      ],
+      "mesh": {
+        "name": "dh4_switch_wipers",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "SphereCollider",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": null,
+          "radius": 0.029999999329447746,
+          "height": 0,
+          "direction": 0
+        }
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "min": 0.0,
+      "max": 135.0,
+      "notches": 4
+    },
+    {
+      "path": "/LocoDH4_Interior/FrontCluster/Sander/C_Sander",
+      "name": "C_Sander",
+      "kind": "Rotary",
+      "rotation": [
+        0.08715574443340302,
+        -2.5946929214000116e-24,
+        1.9352463063245457e-17,
+        0.9961947202682495
+      ],
+      "mesh": {
+        "name": "dh4_switch_sand",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "SphereCollider",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": null,
+          "radius": 0.029999999329447746,
+          "height": 0,
+          "direction": 0
+        }
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "min": 0.0,
+      "max": 90.0,
+      "notches": 3
+    },
+    {
+      "path": "/LocoDH4_Interior/RearCluster/BreakerStarter/C BreakerStarter",
+      "name": "C BreakerStarter",
+      "kind": "ToggleSwitch",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mesh": {
+        "name": "dh4_switch_starter",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "BoxCollider",
+          "position": [
+            0.0,
+            0.0,
+            0.02689981460571289
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "center": [
+            0.0,
+            0.0,
+            -0.009953498840332031
+          ],
+          "size": [
+            0.029999999329447746,
+            0.029999999329447746,
+            0.049111366271972656
+          ],
+          "radius": 0,
+          "height": 0,
+          "direction": 0
+        }
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "min": -32.0,
+      "max": 32.0
+    },
+    {
+      "path": "/LocoDH4_Interior/RearCluster/BreakerElectrics/C BreakerElectrics",
+      "name": "C BreakerElectrics",
+      "kind": "ToggleSwitch",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mesh": {
+        "name": "dh4_switch_electrics",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "BoxCollider",
+          "position": [
+            0.0,
+            0.0,
+            0.02689981460571289
+          ],
+          "rotation": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "center": [
+            0.0,
+            0.0,
+            -0.009953498840332031
+          ],
+          "size": [
+            0.029999999329447746,
+            0.029999999329447746,
+            0.049111366271972656
+          ],
+          "radius": 0,
+          "height": 0,
+          "direction": 0
+        }
+      ],
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "min": -32.0,
+      "max": 32.0
+    },
+    {
+      "path": "/LocoDH4_Interior/RearCluster/BreakerDoor/C BreakerDoor",
+      "name": "C BreakerDoor",
+      "kind": "Lever",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mesh": {
+        "name": "dh4_fusebox_door",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          -0.0,
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "BoxCollider",
+          "position": [
+            0.12269999831914902,
+            0.0,
+            0.0038999998942017555
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "radius": 0,
+          "height": 0,
+          "direction": 0
+        }
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "min": -175.0,
+      "max": 0.0,
+      "notches": 10
+    },
+    {
+      "path": "/LocoDH4_Interior/RearCluster/HandbrakeLargeEU/C handbrake",
+      "name": "C handbrake",
+      "kind": "Lever",
+      "rotation": [
+        9.23871880331717e-07,
+        1.0623999742165324e-06,
+        2.9801579870536443e-08,
+        1.0
+      ],
+      "mesh": null,
+      "colliders": [
+        {
+          "kind": "BoxCollider",
+          "position": [
+            0.0,
+            0.0,
+            0.054999999701976776
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": [
+            0.4000000059604645,
+            0.4000000059604645,
+            0.05999999865889549
+          ],
+          "radius": 0,
+          "height": 0,
+          "direction": 0
+        }
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "min": -165.0,
+      "max": 165.0,
+      "notches": 24
+    },
+    {
+      "path": "/LocoDH4_Interior/GaugeCluster/Bell/C_Bell",
+      "name": "C_Bell",
+      "kind": "ToggleSwitch",
+      "rotation": [
+        0.21263112127780914,
+        0.21263113617897034,
+        -0.6743797659873962,
+        0.6743797063827515
+      ],
+      "mesh": {
+        "name": "dh4_switch_bell",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          4.470348358154297e-08,
+          -1.4901161193847656e-08,
+          0.7071068286895752,
+          0.7071067094802856
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "BoxCollider",
+          "position": [
+            -0.0,
+            -0.0,
+            -0.015699999406933784
+          ],
+          "rotation": [
+            1.4901159417490817e-08,
+            -0.7071067690849304,
+            7.450579886381092e-08,
+            0.70710688829422
+          ],
+          "center": [
+            -0.0009236466139554977,
+            0.0,
+            0.0
+          ],
+          "size": [
+            0.03680524230003357,
+            0.0174558088183403,
+            0.011978468857705593
+          ],
+          "radius": 0,
+          "height": 0,
+          "direction": 0
+        }
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "min": -15.0,
+      "max": 15.0
+    },
+    {
+      "path": "/LocoDH4_Interior/GaugeCluster/CabFan/C_CabFan",
+      "name": "C_CabFan",
+      "kind": "ToggleSwitch",
+      "rotation": [
+        0.45451945066452026,
+        -0.5416752696037292,
+        -0.45451945066452026,
+        0.5416752696037292
+      ],
+      "mesh": {
+        "name": "dh4_switch_fan",
+        "material": "LocoDH4_Interior",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          -0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "colliders": [
+        {
+          "kind": "BoxCollider",
+          "position": [
+            -0.0,
+            -0.0,
+            -0.015699999406933784
+          ],
+          "rotation": [
+            1.4901159417490817e-08,
+            -0.7071067690849304,
+            7.450579886381092e-08,
+            0.70710688829422
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "size": [
+            0.03495796024799347,
+            0.014578273519873619,
+            0.0073159076273441315
+          ],
+          "radius": 0,
+          "height": 0,
+          "direction": 0
+        }
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "min": -15.0,
+      "max": 15.0
+    }
+  ]
+}

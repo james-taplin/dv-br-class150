@@ -1,0 +1,551 @@
+{
+  "profileId": "dvrt_class150_a",
+  "carNames": [
+    "dvrt_class150_a"
+  ],
+  "carTypes": [],
+  "geometry": {
+    "door1Approach": [
+      2.25,
+      1.29643,
+      3.727998257
+    ],
+    "door1Threshold": [
+      1.36,
+      1.29643,
+      3.727998257
+    ],
+    "door2Approach": [
+      -2.25,
+      1.29643,
+      3.727998257
+    ],
+    "door2Threshold": [
+      -1.36,
+      1.29643,
+      3.727998257
+    ],
+    "door3Approach": [
+      2.25,
+      1.29643,
+      -3.636437893
+    ],
+    "door3Threshold": [
+      1.36,
+      1.29643,
+      -3.636437893
+    ],
+    "door4Approach": [
+      -2.25,
+      1.29643,
+      -3.636437893
+    ],
+    "door4Threshold": [
+      -1.36,
+      1.29643,
+      -3.636437893
+    ],
+    "vestibuleA": [
+      0,
+      1.29643,
+      3.727998257
+    ],
+    "vestibuleB": [
+      0,
+      1.29643,
+      -3.636437893
+    ],
+    "corridorCentre": [
+      0,
+      1.29643,
+      0
+    ]
+  },
+  "behaviour": {
+    "stepHeightThreshold": 0.4,
+    "disablePassengerAvoidanceInCorridor": false
+  },
+  "doors": [],
+  "seats": [
+    {
+      "localPosition": [
+        -1.016745,
+        1.29643,
+        5.21181
+      ],
+      "localRotation": [
+        0,
+        90.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -1.016631,
+        1.29643,
+        5.663059
+      ],
+      "localRotation": [
+        0,
+        90.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -1.016631,
+        1.29643,
+        6.508649
+      ],
+      "localRotation": [
+        0,
+        90.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -1.016631,
+        1.29643,
+        7.354239
+      ],
+      "localRotation": [
+        0,
+        90.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -1.080557,
+        1.29643,
+        -2.413062
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -1.080557,
+        1.29643,
+        -1.778376
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -0.629309,
+        1.29643,
+        -1.143804
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -0.629309,
+        1.29643,
+        -0.509116
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -1.080557,
+        1.29643,
+        0.632739
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -1.080557,
+        1.29643,
+        1.267425
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -1.080557,
+        1.29643,
+        1.902111
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -0.629309,
+        1.29643,
+        1.901998
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -0.629309,
+        1.29643,
+        2.536684
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        0.640414,
+        1.29643,
+        -0.405879
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        0.640414,
+        1.29643,
+        0.228807
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        0.640414,
+        1.29643,
+        0.863494
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        1.091662,
+        1.29643,
+        1.498067
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        0.645376,
+        1.29643,
+        -1.008913
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        1.061583,
+        1.29643,
+        -9.865094
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        1.061583,
+        1.29643,
+        -9.230409
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        1.061583,
+        1.29643,
+        -8.595723
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        0.610335,
+        1.29643,
+        -8.595609
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        0.610335,
+        1.29643,
+        -7.960923
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        1.06928,
+        1.29643,
+        -6.819295
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        1.06928,
+        1.29643,
+        -6.184608
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        1.06928,
+        1.29643,
+        -5.549922
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        0.618031,
+        1.29643,
+        -4.915122
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -0.608788,
+        1.29643,
+        -9.865094
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -0.608788,
+        1.29643,
+        -9.230409
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -0.608788,
+        1.29643,
+        -8.595723
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -0.608788,
+        1.29643,
+        -7.961036
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -1.060037,
+        1.29643,
+        -7.960923
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -0.64296,
+        1.29643,
+        -6.819295
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -0.64296,
+        1.29643,
+        -6.184608
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -0.64296,
+        1.29643,
+        -5.549922
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        -0.64296,
+        1.29643,
+        -4.915235
+      ],
+      "localRotation": [
+        0,
+        180.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        1.091662,
+        1.29643,
+        5.051379
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        1.091662,
+        1.29643,
+        5.686066
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        1.091662,
+        1.29643,
+        6.320752
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    },
+    {
+      "localPosition": [
+        1.091662,
+        1.29643,
+        6.955438
+      ],
+      "localRotation": [
+        0,
+        0.0,
+        0
+      ]
+    }
+  ]
+}
