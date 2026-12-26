@@ -303,6 +303,8 @@ public static class Class150Gangway
         two.position=new Vector3(0,0,CarHalfLength+slack)-two.rotation*new Vector3(0,0,there==CouplerDirection.Front?CarHalfLength:-CarHalfLength);
     }
     // What CCL 3.1.12's CoupledAttachmentInternal does on coupling and each frame.
+    // It does not test the end of a car that was coupled on before it loaded; the
+    // helper DLL's TunnelCoupling does that, so here the test always applies.
     public static void Couple(GameObject one,GameObject two,CouplerDirection here,CouplerDirection there) { Uncouple(one); Uncouple(two); Follow(one,here,two,there); Follow(two,there,one,here); }
     public static void Uncouple(GameObject car) { foreach(var a in car.GetComponentsInChildren<CoupledAttachment>(true)) if(a.HideWhenUncoupled) a.MovedObject.localScale=Vector3.zero; }
     static void Follow(GameObject car,CouplerDirection end,GameObject other,CouplerDirection otherEnd)

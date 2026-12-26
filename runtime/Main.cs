@@ -22,6 +22,7 @@ namespace DVRTClass150
             harmony.PatchAll(typeof(Main).Assembly);
             Logger.Log("Class 150 radio spawning uses the game's complete-consist placement.");
             PassengerJobLengths.Install(harmony);
+            TunnelCoupling.Install(harmony);
             return true;
         }
     }

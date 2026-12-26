@@ -36,6 +36,7 @@ namespace HarmonyLib
         }
     }
 }
+namespace DVRTClass150 { internal static class TunnelCoupling { internal static bool Install(HarmonyLib.Harmony harmony) { return true; } } }
 namespace DVRTClass150 { internal static class PassengerJobLengths { internal static bool Install(HarmonyLib.Harmony harmony) { return true; } } }
 namespace UnityModManagerNet
 {
