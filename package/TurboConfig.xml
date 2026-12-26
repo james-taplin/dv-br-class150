@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TurboConfig>
+  <LocoProfiles>
+    <LocoProfile>
+      <Version>2</Version>
+      <LiveryId>dvrt_class150_a</LiveryId>
+      <Enabled>true</Enabled>
+      <Exhausts>
+        <LocoExhaust>
+          <Kind>Replacement</Kind>
+          <Path>[particles]/ExhaustEngineSmoke/ExhaustEngineSmoke(Clone)</Path>
+          <Offset>
+            <x>0</x>
+            <y>0</y>
+            <z>0</z>
+          </Offset>
+        </LocoExhaust>
+      </Exhausts>
+      <ChargerKind>Turbo</ChargerKind>
+      <TurboCharger>
+        <TauUp>2</TauUp>
+        <TauDown>1</TauDown>
+      </TurboCharger>
+      <Smoke>
+        <Density>75</Density>
+        <SootMaxAlpha>0.5</SootMaxAlpha>
+      </Smoke>
+      <SmokeEmitter>
+        <startSize>0.25</startSize>
+        <plumeSize>4.9</plumeSize>
+      </SmokeEmitter>
+      <ShimmerEmitter>
+        <strength>0.005</strength>
+        <lifetime>1</lifetime>
+        <startSize>0.35</startSize>
+        <sizeOverLifetimeEnd>3.2</sizeOverLifetimeEnd>
+      </ShimmerEmitter>
+      <Velocity />
+      <Combustion />
+      <Stack />
+    </LocoProfile>
+    <LocoProfile>
+      <Version>2</Version>
+      <LiveryId>dvrt_class150_b</LiveryId>
+      <Enabled>true</Enabled>
+      <Exhausts>
+        <LocoExhaust>
+          <Kind>Replacement</Kind>
+          <Path>[particles]/ExhaustEngineSmoke/ExhaustEngineSmoke(Clone)</Path>
+          <Offset>
+            <x>0</x>
+            <y>0</y>
+            <z>0</z>
+          </Offset>
+        </LocoExhaust>
+      </Exhausts>
+      <ChargerKind>Turbo</ChargerKind>
+      <TurboCharger>
+        <TauUp>2</TauUp>
+        <TauDown>1</TauDown>
+      </TurboCharger>
+      <Smoke>
+        <Density>75</Density>
+        <SootMaxAlpha>0.5</SootMaxAlpha>
+      </Smoke>
+      <SmokeEmitter>
+        <startSize>0.25</startSize>
+        <plumeSize>4.9</plumeSize>
+      </SmokeEmitter>
+      <ShimmerEmitter>
+        <strength>0.005</strength>
+        <lifetime>1</lifetime>
+        <startSize>0.35</startSize>
+        <sizeOverLifetimeEnd>3.2</sizeOverLifetimeEnd>
+      </ShimmerEmitter>
+      <Velocity />
+      <Combustion />
+      <Stack />
+    </LocoProfile>
+  </LocoProfiles>
+</TurboConfig>

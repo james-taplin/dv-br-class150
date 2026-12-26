@@ -10,6 +10,7 @@ A two-car British Rail Class 150 diesel multiple unit, as a drivable passenger t
 - Runs passenger services through Passenger Jobs
 - Couples and works in multiple; the two cars can also be parted
 - Optional seated passengers with DV People
+- Optional turbo exhaust smoke with TurboTurbo
 
 ## Install
 
@@ -27,6 +28,8 @@ By hand: copy the `dvrt_class150` folder from the ZIP into `Derail Valley\Mods`.
 **Getting one:** spawn it with the comms radio, which always places the complete pair, or take a job from Passenger Jobs: regional jobs use 2 or 4 cars, intercity jobs 6 or 8, where the platforms are long enough. It does not appear at stations by itself. In career you need the DH4 licence, and Multiple Unit to drive both engines from one cab.
 
 **Seated passengers:** install [DV People](https://www.nexusmods.com/derailvalley/mods/1601), then copy the 16 files from the mod's `passengers` folder into `Derail Valley\Mods\DV_People\PassengerCars`. Copy them again when you update the mod.
+
+**Exhaust smoke:** with [TurboTurbo](https://www.nexusmods.com/derailvalley/mods/1700) installed, both cars use the smoke settings that come with the mod. There is nothing to copy.
 
 ## Driving
 
@@ -56,7 +59,7 @@ You need Unity 2019.4.40f1, Git Bash, Python with UnityPy and numpy, and your ow
 | `model` | Scripts that prepare the model in Blender and draw the textures |
 | `runtime` | Small helper DLL: spawns the complete pair and keeps cab readouts and sounds right |
 | `passengers` | Seats and doorways for DV People |
-| `package`, `licence` | The player readme, and the licences of others' work |
+| `package`, `licence` | The player readme and TurboTurbo smoke settings, and the licences of others' work |
 | `checks`, `tools` | Automatic checks and the build script |
 
 The finished models are included, so Blender is only needed to change them, and Pillow and OpenCV only to redraw the textures. To change the model, get the original from [timblewee's page](https://sketchfab.com/3d-models/train-class-150-dmu-transport-for-wales-c8247601e3b84d40a7227548ca41829f) and see the top of `model/prepare.py`.

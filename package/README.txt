@@ -30,6 +30,10 @@ Install DV People, then copy the 16 files from the passengers folder of this mod
 into Derail Valley\Mods\DV_People\PassengerCars and restart the game. Copy them
 again when you update this mod.
 
+EXHAUST SMOKE (OPTIONAL)
+Install TurboTurbo. It reads the smoke settings that come with this mod, with
+nothing to copy.
+
 CREDIT
 Adapted from "Train - Class 150 DMU Transport for Wales" by timblewee, CC BY 4.0.
 See CREDITS.md and the licence folder.

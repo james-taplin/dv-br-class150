@@ -14,6 +14,7 @@ files = {name: (build / name).read_bytes() for name in ('ccl_bundle', 'ccl_bundl
 files['Info.json'] = (json.dumps(info, indent=2) + '\n').encode()
 files['DVRTClass150.dll'] = (ROOT / 'build/helper/DVRTClass150.dll').read_bytes()
 files['README.txt'] = (ROOT / 'package/README.txt').read_bytes()
+files['TurboConfig.xml'] = (ROOT / 'package/TurboConfig.xml').read_bytes()
 files['CREDITS.md'] = (ROOT / 'CREDITS.md').read_bytes()
 files['LICENSE'] = (ROOT / 'LICENSE').read_bytes()
 for path in sorted((ROOT / 'licence').iterdir()):
