@@ -13,7 +13,7 @@ mod, remove its trains from your save.
 
 GETTING ONE
 Spawn it with the comms radio, which always places the complete pair, or take a
-job from Passenger Jobs. Regional jobs use 2 or 4 cars and intercity jobs 6 or 8,
+job from Passenger Jobs. Regional jobs use 2 cars and intercity jobs 4 or 6,
 where the platforms are long enough. In career you need the DH4 licence, and
 Multiple Unit to drive both engines from one cab.
 

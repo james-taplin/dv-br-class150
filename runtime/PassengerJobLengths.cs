@@ -8,7 +8,7 @@ using HarmonyLib;
 
 namespace DVRTClass150
 {
-    // Train lengths for Passenger Jobs: 2 or 4 cars on regional jobs, 6 or 8 on
+    // Train lengths for Passenger Jobs: 2 cars on regional jobs, 4 or 6 on
     // intercity jobs, never the other way round.
     //
     // Passenger Jobs has one repeat limit per train and always fills up to it, so
@@ -23,7 +23,7 @@ namespace DVRTClass150
         // PassengerJobs.Generation.RouteType, which Harmony hands over as its number.
         private const int Express = 0, Local = 1;
         private const float Separation = .3f;
-        private static readonly int[] RegionalPairs = { 1, 2 }, IntercityPairs = { 3, 4 };
+        private static readonly int[] RegionalPairs = { 1 }, IntercityPairs = { 2, 3 };
 
         // For the job Passenger Jobs is making at this moment. It chooses the route's
         // trains, one of them and its limit in a single step on the main thread.
@@ -50,7 +50,7 @@ namespace DVRTClass150
                 harmony.Patch(choose, prefix: new HarmonyMethod(typeof(PassengerJobLengths), "ChoosePrefix"));
                 harmony.Patch(enabled, prefix: new HarmonyMethod(typeof(PassengerJobLengths), "EnabledPrefix"),
                     postfix: new HarmonyMethod(typeof(PassengerJobLengths), "EnabledPostfix"));
-                Main.Logger.Log("Class 150 passenger jobs: 2 or 4 cars regional, 6 or 8 cars intercity.");
+                Main.Logger.Log("Class 150 passenger jobs: 2 cars regional, 4 or 6 cars intercity.");
                 return true;
             }
             catch (Exception ex)

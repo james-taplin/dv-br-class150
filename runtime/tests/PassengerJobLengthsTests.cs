@@ -83,26 +83,26 @@ internal static class Tests
         Assert(Lengths(RouteType.Local,240)=="4"&&Lengths(RouteType.Express,400)=="","without the patch: regional always 4, never intercity");
         DVRTClass150.PassengerJobLengths.Pick=n=>random.Next(n);
         Assert(DVRTClass150.PassengerJobLengths.Install(new Harmony("test"))&&DVRTClass150.Main.Logger.Bad==0,"all three patches go in");
-        // A pair is 43.1 m; 2, 4, 6 and 8 cars need platforms of 49.6, 95.3, 141 and 186.7 m.
-        Assert(Lengths(RouteType.Local,240)=="2,4","regional is 2 or 4"); Assert(Lengths(RouteType.Local,1000)=="2,4","regional never longer on a long platform");
+        // A pair is 43.1 m; 2, 4 and 6 cars need platforms of 49.6, 95.3 and 141 m.
+        Assert(Lengths(RouteType.Local,240)=="2","regional is 2"); Assert(Lengths(RouteType.Local,1000)=="2","regional never longer on a long platform");
         Assert(Lengths(RouteType.Local,90)=="2","regional short platform is 2"); Assert(Lengths(RouteType.Local,45)=="","regional too short is none");
-        Assert(Lengths(RouteType.Express,400)=="6,8","intercity is 6 or 8"); Assert(Lengths(RouteType.Express,1000)=="6,8","intercity never longer");
-        Assert(Lengths(RouteType.Express,160)=="6","intercity medium platform is 6"); Assert(Lengths(RouteType.Express,130)=="","intercity too short is none, not 2 or 4");
+        Assert(Lengths(RouteType.Express,400)=="4,6","intercity is 4 or 6"); Assert(Lengths(RouteType.Express,1000)=="4,6","intercity never longer");
+        Assert(Lengths(RouteType.Express,130)=="4","intercity medium platform is 4"); Assert(Lengths(RouteType.Express,90)=="","intercity too short is none, not 2");
         for(double p=40;p<220;p+=.05) foreach(RouteType r in new[]{RouteType.Local,RouteType.Express})
-        { int n; if(Job(r,p,out n,"dvrt")!=null) { if(!(r==RouteType.Local?n==2||n==4:n==6||n==8)) Assert(false,r+" gave "+n+" cars at "+p); } }
+        { int n; if(Job(r,p,out n,"dvrt")!=null) { if(!(r==RouteType.Local?n==2:n==4||n==6)) Assert(false,r+" gave "+n+" cars at "+p); } }
         Assert(true,"no other length at any platform from 40 to 220 m");
-        int four=0; for(int i=0;i<4000;i++) { int n; Job(RouteType.Local,240,out n,"dvrt"); if(n==4) four++; } Assert(four>1800&&four<2200,"2 and 4 come up equally often");
+        int four=0; for(int i=0;i<4000;i++) { int n; Job(RouteType.Express,400,out n,"dvrt"); if(n==4) four++; } Assert(four>1800&&four<2200,"4 and 6 come up equally often");
         foreach(bool alone in new[]{false,true}) foreach(bool prefer in new[]{false,true})
         {
             CCLIntegration.TrainsetAlone=alone; CCLIntegration.PreferCCL=prefer; string t="settings "+alone+prefer;
-            Assert(Lengths(RouteType.Local,240)=="2,4"&&Lengths(RouteType.Express,400)=="6,8",t); int n;
-            for(int i=0;i<200;i++) Assert(Job(RouteType.Express,130,out n)!=null&&n>0,t+": others still run where we do not fit");
+            Assert(Lengths(RouteType.Local,240)=="2"&&Lengths(RouteType.Express,400)=="4,6",t); int n;
+            for(int i=0;i<200;i++) Assert(Job(RouteType.Express,90,out n)!=null&&n>0,t+": others still run where we do not fit");
         }
         CCLIntegration.TrainsetAlone=CCLIntegration.PreferCCL=false;
         var other=all.First(l=>l.id=="other_set"); Assert(CCLIntegration.GetMaxRepeatedSpawn(other)==5&&CCLIntegration.GetMaxRepeatedSpawn(all[0])==int.MaxValue,"other trains keep their limit");
         other.AllowOnExpressRoutes=false; Assert(!CCLIntegration.IsLiveryEnabled(other,RouteType.Express)&&CCLIntegration.IsLiveryEnabled(other,RouteType.Local),"other trains keep their routes");
         foreach(var l in all.Where(l=>l.id.StartsWith("dvrt"))) l.Enabled=false; Assert(Lengths(RouteType.Express,400)==""&&Lengths(RouteType.Local,240)=="","switched off in Custom Car Loader stays off");
         Assert(DVRTClass150.Main.Logger.Bad==0,"no errors logged");
-        Console.WriteLine("PASS: "+assertions+" passenger job length assertions (2/4 regional, 6/8 intercity, short platforms, settings, other trains untouched).");
+        Console.WriteLine("PASS: "+assertions+" passenger job length assertions (2 regional, 4/6 intercity, short platforms, settings, other trains untouched).");
     }
 }
